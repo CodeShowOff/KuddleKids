@@ -3,7 +3,7 @@
    ========================================================================== */
 
 // Update this single value to change the default email target on /contact.
-const SUPPORT_EMAIL = 'mail.kuddlekids.vercel.app';
+const SUPPORT_EMAIL = 'mail.kuddlekids@gmail.com';
 
 (function () {
   'use strict';
