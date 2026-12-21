@@ -3,8 +3,7 @@
    ========================================================================== */
 
 // Update this single value to change the default email target on /contact.
-const SUPPORT_EMAIL = 'mail';
-const GITHUB_ISSUES_URL = 'https://github.com/CodeShowOff/Kuddle/issues/new';
+const SUPPORT_EMAIL = 'mail.kuddlekids.vercel.app';
 
 (function () {
   'use strict';
@@ -181,15 +180,6 @@ const GITHUB_ISSUES_URL = 'https://github.com/CodeShowOff/Kuddle/issues/new';
         } catch {
           showToast('Could not access clipboard. Please copy your message manually.');
         }
-      });
-    }
-
-    const ghBtn = document.querySelector('#open-github-issue-btn');
-    if (ghBtn) {
-      ghBtn.addEventListener('click', () => {
-        const { subject, body } = buildSummary();
-        const url = `${GITHUB_ISSUES_URL}?title=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        window.open(url, '_blank', 'noopener,noreferrer');
       });
     }
   }
