@@ -13,7 +13,7 @@ Zero build step and zero npm dependencies — ready to upload directly to GitHub
 
 ## Before Deploying (Optional Customizations)
 
-1. **Microsoft Store link:** Once your Partner Center listing is approved, update the download buttons in `index.html` (search for `data-store-link`) to point to your `https://apps.microsoft.com/detail/...` URL.
+1. **Microsoft Store link:** Download buttons (`data-store-link`) currently point to `https://apps.microsoft.com/detail/9N7B0B65PJ7Z?referrer=website`.
 2. **Contact email:** On `/contact`, update `SUPPORT_EMAIL` in `app.js` (and the displayed email placeholder in `contact/index.html` if you want to show your public email address).
 
 ## Deploy to Vercel via GitHub
