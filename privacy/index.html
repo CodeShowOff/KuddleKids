@@ -9,33 +9,33 @@
   <link rel="canonical" href="https://kuddlekids.vercel.app/privacy" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-inner">
       <a href="/" class="brand" aria-label="Kuddle Kids Home">
-        <img src="/assets/logo.png" alt="Kuddle Kids logo" width="36" height="36" />
+        <img src="/assets/logo.png" alt="Kuddle Kids logo" width="38" height="38" />
         <span>Kuddle Kids</span>
-        <span class="brand-tag">v1.0</span>
+        <span class="brand-pill">Ages 3–12</span>
       </a>
 
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="/#features">Activities</a></li>
-          <li><a href="/#preview">Preview</a></li>
-          <li><a href="/#safety">Safety</a></li>
+          <li><a href="/#worlds">Worlds</a></li>
+          <li><a href="/#preview">Inside App</a></li>
+          <li><a href="/#how">How It Works</a></li>
+          <li><a href="/#parents">Parents</a></li>
           <li><a href="/support">Support</a></li>
-          <li><a href="/privacy" class="active">Privacy</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <a href="/#download" class="btn btn-primary btn-sm">Get Kuddle Kids</a>
+        <a href="/#download" class="btn btn-warm btn-sm">Get Kuddle Free</a>
         <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
@@ -43,15 +43,25 @@
 
   <main>
     <section class="page-hero">
-      <div class="container">
-        <span class="eyebrow">Legal &amp; Privacy</span>
-        <h1>Privacy Policy</h1>
-        <p>Kuddle Kids is a local-first, parent-controlled Windows Kids Mode launcher designed for children aged 3–12 on shared family computers. We do not collect, transmit, sell, or share personal information.</p>
-        <div class="page-meta">
-          <span><strong>Effective Date:</strong> December 22, 2026</span>
-          <span><strong>Publisher:</strong> CodeShowOff</span>
-          <span><strong>Application:</strong> Kuddle Kids (Windows Desktop App)</span>
-          <button type="button" class="btn btn-secondary btn-sm no-print" data-print style="padding: 5px 12px; font-size: 0.8rem;">Print / Save PDF</button>
+      <div class="container page-hero-grid">
+        <div>
+          <span class="sticker-badge mint">Legal &amp; Privacy</span>
+          <h1>Privacy Policy</h1>
+          <p>Kuddle Kids is a local-first Windows application for families. We never collect, track, sell, or upload personal information.</p>
+          <div class="page-meta">
+            <span><strong>Effective:</strong> December 22, 2026</span>
+            <span><strong>Publisher:</strong> CodeShowOff</span>
+            <button type="button" class="btn btn-secondary btn-sm no-print" data-print style="padding: 6px 14px; font-size: 0.84rem;">Print / Save PDF</button>
+          </div>
+        </div>
+
+        <div class="page-hero-art" aria-hidden="true">
+          <svg viewBox="0 0 220 180" fill="none">
+            <path d="M110 18L50 42v42c0 38 25 66 60 76 35-10 60-38 60-76V42L110 18z" fill="#6EE7B7" stroke="#059669" stroke-width="5"/>
+            <rect x="86" y="76" width="48" height="40" rx="11" fill="#FFFFFF"/>
+            <path d="M96 76v-12a14 14 0 0 1 28 0v12" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="110" cy="94" r="5" fill="#059669"/>
+          </svg>
         </div>
       </div>
     </section>
@@ -62,11 +72,11 @@
         <ul>
           <li><a href="#collect">1. Information We Collect</a></li>
           <li><a href="#local-data">2. Local Data on Your PC</a></li>
-          <li><a href="#browser">3. Offline Apps vs. Kids Browser</a></li>
+          <li><a href="#browser">3. Offline Apps vs. Browser</a></li>
           <li><a href="#children">4. Children's Privacy</a></li>
           <li><a href="#permissions">5. System Permissions</a></li>
-          <li><a href="#manage">6. Managing &amp; Deleting Data</a></li>
-          <li><a href="#changes">7. Changes to This Policy</a></li>
+          <li><a href="#manage">6. Deleting Your Data</a></li>
+          <li><a href="#changes">7. Policy Updates</a></li>
           <li><a href="#contact-info">8. Contact</a></li>
         </ul>
       </aside>
@@ -97,91 +107,93 @@
         </ul>
 
         <h2 id="local-data">2. Data Stored Locally on Your Computer</h2>
-        <p>All application data stays strictly on your Windows device under your user profile's <code>%AppData%\Kuddle\</code> folder:</p>
+        <p>All application data stays strictly on your Windows device under <code>%AppData%\Kuddle\</code>:</p>
         <ul>
-          <li><strong>Settings (<code>launcher.json</code> &amp; <code>Backups\</code>):</strong> Launcher preferences, session timer settings, and your parental PIN stored strictly as a salted <code>PBKDF2-SHA256</code> cryptographic hash (never in plaintext).</li>
-          <li><strong>Local Database (<code>kuddle.db</code>):</strong> Activity progress, session usage timers, creation metadata, and your parent-approved website allowlist.</li>
-          <li><strong>Child Creations (<code>KidsData\Creations\</code>):</strong> Drawings, coloring projects, and flipbooks created inside Kuddle Kids. These remain inside Kuddle's own folder and are accessible to parents from PIN-protected <strong>Settings &rarr; Websites &rarr; Open Creations Folder</strong>.</li>
-          <li><strong>Isolated Browser Data (<code>WebView2\</code>):</strong> Cookies, cache, and site storage created by Microsoft Edge WebView2 when visiting parent-approved websites inside the Kids Browser.</li>
-          <li><strong>Diagnostics (<code>Logs\</code>):</strong> Local log files (<code>kuddle.log</code> and <code>kuddle-recovery.log</code>) written strictly to disk to assist with troubleshooting. They are never automatically uploaded.</li>
-          <li><strong>Lockdown State Marker (<code>lockdown-state.json</code>):</strong> Tracks whether optional parent-enabled Windows lockdown policies are active so they can be cleanly restored upon PIN-verified exit or crash recovery.</li>
+          <li><strong>Settings (<code>launcher.json</code> &amp; <code>Backups\</code>):</strong> Preferences, timer settings, and your parental PIN stored strictly as a salted <code>PBKDF2-SHA256</code> hash.</li>
+          <li><strong>Local Database (<code>kuddle.db</code>):</strong> Activity progress, session usage timers, creation metadata, and your approved website allowlist.</li>
+          <li><strong>Child Creations (<code>KidsData\Creations\</code>):</strong> Drawings, coloring projects, and flipbooks created inside Kuddle Kids.</li>
+          <li><strong>Isolated Browser Data (<code>WebView2\</code>):</strong> Cookies and cache created by Microsoft Edge WebView2 for parent-approved websites.</li>
+          <li><strong>Diagnostics (<code>Logs\</code>):</strong> Local log files (<code>kuddle.log</code>, <code>kuddle-recovery.log</code>) kept on disk for troubleshooting only.</li>
+          <li><strong>Lockdown Marker (<code>lockdown-state.json</code>):</strong> Tracks optional parent-enabled Windows lockdown policies so they restore cleanly on unlock or recovery.</li>
         </ul>
 
         <div class="callout callout-green">
           Kuddle Kids does <strong>not</strong> scan, modify, delete, or upload personal files outside <code>%AppData%\Kuddle\</code>.
         </div>
 
-        <h2 id="browser">3. Built-In Offline Activities vs. Kids Browser (Internet Access)</h2>
+        <h2 id="browser">3. Built-In Offline Activities vs. Kids Browser</h2>
         <ul>
-          <li><strong>Built-In Offline Activities:</strong> All bundled HTML5 games, creative tools, storybooks, music apps, and learning activities run locally from the application package using an offline virtual host (<code>app.kuddle.local</code>). They make <strong>zero</strong> external network requests.</li>
-          <li><strong>Kids Browser (WebView2):</strong> When a child opens a website from the parent-approved allowlist (for example, YouTube Kids, PBS KIDS, Nat Geo Kids, Scratch, or Starfall), the Kids Browser connects directly to that <code>https://</code> website via Microsoft Edge WebView2.
+          <li><strong>Built-In Offline Activities:</strong> All bundled HTML5 games, creative tools, storybooks, music apps, and learning lessons run offline from an internal virtual host (<code>app.kuddle.local</code>) with zero external network requests.</li>
+          <li><strong>Kids Browser (WebView2):</strong> When a child opens a parent-approved <code>https://</code> site (such as YouTube Kids, PBS KIDS, Nat Geo Kids, Scratch, or Starfall), WebView2 connects directly to that site.
             <ul>
-              <li>Non-HTTPS schemes (<code>http://</code>, <code>file://</code>, <code>edge://</code>, <code>javascript:</code>, etc.), general <code>youtube.com</code>, and common account-login domains (<code>accounts.google.com</code>, <code>myaccount.google.com</code>, <code>login.microsoftonline.com</code>) are blocked by policy.</li>
-              <li>Third-party websites you approve and visit inside the Kids Browser operate under their <strong>own privacy policies and terms</strong>. CodeShowOff does not control data collected by those external sites.</li>
+              <li>Non-HTTPS schemes, general <code>youtube.com</code>, and common sign-in domains (<code>accounts.google.com</code>, <code>myaccount.google.com</code>, <code>login.microsoftonline.com</code>) are blocked by policy.</li>
+              <li>Third-party websites you approve operate under their <strong>own privacy policies and terms</strong>.</li>
             </ul>
           </li>
         </ul>
 
         <h2 id="children">4. Children's Privacy</h2>
-        <p>Kuddle Kids is intended for use by children <strong>under a parent or guardian's supervision</strong>. Because Kuddle Kids stores all data locally and transmits no personal data to CodeShowOff, it does not knowingly collect personal information from children or adults.</p>
+        <p>Kuddle Kids is intended for use by children <strong>under a parent or guardian's supervision</strong>. Because all data remains local and nothing is transmitted to CodeShowOff, we do not knowingly collect personal information from children or adults.</p>
 
         <h2 id="permissions">5. System Permissions &amp; Parental Controls</h2>
-        <p>Kuddle Kids provides optional parental kiosk features to prevent accidental exits from Kids Mode:</p>
+        <p>Kuddle Kids provides optional parental kiosk features:</p>
         <ul>
-          <li>Local keyboard shortcut suppression (<code>WH_KEYBOARD_LL</code>), taskbar hiding, and fullscreen window management while Kids Mode is active.</li>
-          <li>An out-of-process recovery watchdog (<code>KuddleRecovery.exe</code>) that restores the PIN-protected lock screen if the app exits unexpectedly.</li>
-          <li>Optional <strong>Start with Windows</strong> registration (<code>HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</code>) and optional UAC-elevated hardened Windows lockdown policies (<code>DisableTaskMgr</code>, <code>DisableLockWorkstation</code>, <code>HideFastUserSwitching</code>), which are applied only with explicit parental approval and cleared upon PIN-verified unlock.</li>
+          <li>Local keyboard shortcut suppression (<code>WH_KEYBOARD_LL</code>), taskbar hiding, and fullscreen window management during Kids Mode.</li>
+          <li>An out-of-process recovery watchdog (<code>KuddleRecovery.exe</code>) that restores the PIN lock screen if the app exits unexpectedly.</li>
+          <li>Optional <strong>Start with Windows</strong> registration (<code>HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</code>) and optional UAC-elevated hardened Windows lockdown policies, cleared upon PIN-verified unlock.</li>
         </ul>
-        <p>None of these features transmit data off your device.</p>
 
         <h2 id="manage">6. Managing &amp; Deleting Your Data</h2>
-        <p>You have full control over all locally stored data:</p>
         <ul>
-          <li><strong>Clear browser cookies &amp; cache:</strong> Open PIN-protected <strong>Settings &rarr; Websites &rarr; Clear Browser Data</strong>.</li>
-          <li><strong>Delete child creations or backups:</strong> Open <strong>Settings &rarr; Websites &rarr; Open Creations Folder</strong> or remove files inside <code>%AppData%\Kuddle\</code>.</li>
-          <li><strong>Remove all app data:</strong> Uninstall Kuddle Kids and delete the <code>%AppData%\Kuddle\</code> directory.</li>
+          <li><strong>Clear browser cookies &amp; cache:</strong> Open <strong>Settings &rarr; Websites &rarr; Clear Browser Data</strong>.</li>
+          <li><strong>Delete child creations or backups:</strong> Open <strong>Settings &rarr; Websites &rarr; Open Creations Folder</strong> or delete files in <code>%AppData%\Kuddle\</code>.</li>
+          <li><strong>Remove all app data:</strong> Uninstall Kuddle Kids and delete <code>%AppData%\Kuddle\</code>.</li>
         </ul>
 
         <h2 id="changes">7. Changes to This Policy</h2>
-        <p>If Kuddle Kids adds cloud features, telemetry, or online services in a future release, this Privacy Policy will be updated before those features are enabled, along with a new effective date at the top of this page.</p>
+        <p>If Kuddle Kids ever adds online services or telemetry in a future version, this Privacy Policy will be updated before those features are enabled.</p>
 
         <h2 id="contact-info">8. Contact</h2>
-        <p>For privacy questions or support regarding Kuddle Kids, reach out to the publisher (<strong>CodeShowOff</strong>):</p>
+        <p>Questions about privacy? Reach out to <strong>CodeShowOff</strong>:</p>
         <ul>
           <li><strong>Email:</strong> <a href="mailto:mail.kuddlekids@gmail.com">mail.kuddlekids@gmail.com</a></li>
           <li><strong>Contact page:</strong> <a href="/contact">https://kuddlekids.vercel.app/contact</a></li>
           <li><strong>Support hub:</strong> <a href="/support">https://kuddlekids.vercel.app/support</a></li>
-          <li><strong>Website:</strong> <a href="/">https://kuddlekids.vercel.app/</a></li>
         </ul>
       </article>
     </div>
   </main>
+
+  <svg class="meadow-hills-svg" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="background:var(--cream);">
+    <path d="M0,45 Q360,5 720,40 T1440,30 L1440,80 L0,80 Z" fill="#7ED957"/>
+    <path d="M0,60 Q400,20 820,52 T1440,48 L1440,80 L0,80 Z" fill="#5CC247"/>
+  </svg>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
           <a href="/" class="footer-brand">
-            <img src="/assets/logo.png" alt="Kuddle Kids logo" width="34" height="34" />
+            <img src="/assets/logo.png" alt="Kuddle Kids logo" width="36" height="36" />
             <span>Kuddle Kids</span>
           </a>
-          <p>A secure, local-first Kids Mode application for Windows that keeps kids happily learning and playing while parents stay in control.</p>
+          <p>A joyful, PIN-protected Kids Mode playground for shared Windows PCs.</p>
         </div>
 
         <div>
-          <h3>Product</h3>
+          <h3>Explore</h3>
           <ul>
-            <li><a href="/#features">Activities</a></li>
+            <li><a href="/#worlds">Kids Worlds</a></li>
             <li><a href="/#preview">Screenshots</a></li>
-            <li><a href="/#safety">Parental Controls</a></li>
-            <li><a href="/#download">Download</a></li>
+            <li><a href="/#how">How It Works</a></li>
+            <li><a href="/#parents">Parent Controls</a></li>
           </ul>
         </div>
 
         <div>
-          <h3>Support</h3>
+          <h3>Help</h3>
           <ul>
-            <li><a href="/support">Support Hub &amp; FAQ</a></li>
+            <li><a href="/support">Support &amp; FAQ</a></li>
             <li><a href="/support#child-account">Child Account Guide</a></li>
             <li><a href="/support#troubleshooting">Troubleshooting</a></li>
             <li><a href="/contact">Contact Us</a></li>
@@ -192,7 +204,7 @@
           <h3>Legal</h3>
           <ul>
             <li><a href="/privacy">Privacy Policy</a></li>
-            <li><a href="/privacy#local-data">Local Data Policy</a></li>
+            <li><a href="/privacy#local-data">Local Storage</a></li>
             <li><a href="/privacy#children">Children's Privacy</a></li>
           </ul>
         </div>
@@ -200,7 +212,7 @@
 
       <div class="footer-bottom">
         <span>&copy; 2026 CodeShowOff &middot; Kuddle Kids v1.0.0</span>
-        <span>Zero ads &middot; Zero tracking &middot; Built for families on Windows</span>
+        <span>Zero ads &middot; Zero tracking &middot; Built for families</span>
       </div>
     </div>
   </footer>

@@ -2,7 +2,6 @@
    Kuddle Kids Website — Lightweight Vanilla JS
    ========================================================================== */
 
-// Update this single value to change the default email target on /contact.
 const SUPPORT_EMAIL = 'mail.kuddlekids@gmail.com';
 
 (function () {
@@ -48,6 +47,23 @@ const SUPPORT_EMAIL = 'mail.kuddlekids@gmail.com';
     el.classList.add('show');
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+  }
+
+  // Interactive Age Filter on Toybox Cards (echoes Kuddle's in-app age bar)
+  const agePills = document.querySelectorAll('.age-pill');
+  const toyCards = document.querySelectorAll('.toy-card[data-ages]');
+  if (agePills.length && toyCards.length) {
+    agePills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const chosen = pill.dataset.age;
+        agePills.forEach((p) => p.setAttribute('aria-pressed', String(p === pill)));
+        toyCards.forEach((card) => {
+          const ages = (card.dataset.ages || '').split(',').map((s) => s.trim());
+          const matches = chosen === 'all' || ages.includes(chosen);
+          card.classList.toggle('is-dimmed', !matches);
+        });
+      });
+    });
   }
 
   // Lightbox for screenshots
@@ -115,11 +131,24 @@ const SUPPORT_EMAIL = 'mail.kuddlekids@gmail.com';
         showcaseImg.setAttribute('data-caption', title + ' — ' + desc);
         if (showcaseTitle) showcaseTitle.textContent = title;
         if (showcaseDesc) showcaseDesc.textContent = desc;
-        if (showcaseLabel) showcaseLabel.textContent = 'Kuddle Kids v1.0.0 — ' + title;
+        if (showcaseLabel) showcaseLabel.textContent = title;
         if (showcaseZoom) showcaseZoom.setAttribute('data-caption', title + ' — ' + desc);
       });
     });
   }
+
+  // Clicking a Toybox card jumps smoothly to its matching screenshot tab
+  document.querySelectorAll('.toy-card[data-tab-index]').forEach((card) => {
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', () => {
+      const idx = Number(card.dataset.tabIndex);
+      const tab = showcaseTabs[idx];
+      if (tab) {
+        tab.click();
+        document.querySelector('#preview')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
 
   // FAQ Accordions
   document.querySelectorAll('.faq-item').forEach((item) => {
@@ -165,7 +194,7 @@ const SUPPORT_EMAIL = 'mail.kuddlekids@gmail.com';
       const { subject, body } = buildSummary();
       const mailto = `mailto:${encodeURIComponent(SUPPORT_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       window.location.href = mailto;
-      showToast('Opening your email app with your draft message...');
+      showToast('Opening your email app...');
     });
 
     const copyBtn = document.querySelector('#copy-message-btn');
@@ -176,9 +205,9 @@ const SUPPORT_EMAIL = 'mail.kuddlekids@gmail.com';
         const text = `To: ${SUPPORT_EMAIL}\nSubject: ${subject}\n\n${body}`;
         try {
           await navigator.clipboard.writeText(text);
-          showToast('Message copied to clipboard!');
+          showToast('Message copied!');
         } catch {
-          showToast('Could not access clipboard. Please copy your message manually.');
+          showToast('Please copy your message manually.');
         }
       });
     }
