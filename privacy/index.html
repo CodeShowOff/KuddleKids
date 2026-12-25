@@ -61,7 +61,7 @@
           <h1>Privacy Policy</h1>
           <p>Kuddle Kids is a local-first Windows application for families. We never collect, track, sell, or upload personal information.</p>
           <div class="page-meta">
-            <span><strong>Effective:</strong> December 22, 2026</span>
+            <span><strong>Effective:</strong> December 26, 2026</span>
             <span><strong>Publisher:</strong> CodeShowOff</span>
             <button type="button" class="btn btn-secondary btn-sm no-print" data-print style="padding: 6px 14px; font-size: 0.84rem;">Print / Save PDF</button>
           </div>
@@ -135,7 +135,11 @@
 
         <h2 id="browser">3. Built-In Offline Activities vs. Kids Browser</h2>
         <ul>
-          <li><strong>Built-In Offline Activities:</strong> All bundled HTML5 games, creative tools, storybooks, music apps, and learning lessons run offline from an internal virtual host (<code>app.kuddle.local</code>) with zero external network requests.</li>
+          <li><strong>Built-In Offline Activities:</strong> All bundled HTML5 games, creative tools, storybooks, music apps, and learning lessons run offline from an internal virtual host (<code>app.kuddle.local</code>) with zero external network requests.
+            <ul>
+              <li><strong>Pocket Buddy Offline Voice Repeat (Microphone):</strong> If a child taps the microphone button inside <strong>Pocket Buddy</strong>, Kuddle allows local microphone access strictly for <code>https://app.kuddle.local/games/virtual-pet/</code>. Audio is buffered only in temporary memory (RAM) to play back funny pitch-shifted echoes, is <strong>never</strong> saved to disk or transmitted over the network, and is released immediately when the microphone is turned off or the game closes. All other activities and external websites remain blocked from microphone access.</li>
+            </ul>
+          </li>
           <li><strong>Kids Browser (WebView2):</strong> When a child opens a parent-approved <code>https://</code> site (such as YouTube Kids, PBS KIDS, Nat Geo Kids, Scratch, or Starfall), WebView2 connects directly to that site.
             <ul>
               <li>Non-HTTPS schemes, general <code>youtube.com</code>, and common sign-in domains (<code>accounts.google.com</code>, <code>myaccount.google.com</code>, <code>login.microsoftonline.com</code>) are blocked by policy.</li>
@@ -153,6 +157,7 @@
           <li>Local keyboard shortcut suppression (<code>WH_KEYBOARD_LL</code>), taskbar hiding, and fullscreen window management during Kids Mode.</li>
           <li>An out-of-process recovery watchdog (<code>KuddleRecovery.exe</code>) that restores the PIN lock screen if the app exits unexpectedly.</li>
           <li>Optional <strong>Start with Windows</strong> registration (<code>HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</code>) and optional UAC-elevated hardened Windows lockdown policies, cleared upon PIN-verified unlock.</li>
+          <li><strong>Optional Microphone Access (Pocket Buddy only):</strong> Declared in the app manifest solely for local, real-time voice repeat inside the offline <strong>Pocket Buddy</strong> game. External websites and all other activities are strictly denied microphone access, and audio is never recorded or uploaded.</li>
         </ul>
 
         <h2 id="manage">6. Managing &amp; Deleting Your Data</h2>
@@ -166,7 +171,7 @@
         <p>If Kuddle Kids ever adds online services or telemetry in a future version, this Privacy Policy will be updated before those features are enabled.</p>
 
         <h2 id="pricing">8. Pricing, Terms &amp; Future Updates</h2>
-        <p>As of <code>v1.1.0</code>, Kuddle Kids is currently available to download and use at no cost, with no ads or in-app purchases. Future versions or updates may introduce a one-time purchase/installation fee, optional paid features, or subscription plans. Any pricing changes will always be clearly shown before payment is required, and no charges will ever be applied automatically without explicit parental authorization.</p>
+        <p>As of <code>v1.2.0</code>, Kuddle Kids is currently available to download and use at no cost, with no ads or in-app purchases. Future versions or updates may introduce a one-time purchase/installation fee, optional paid features, or subscription plans. Any pricing changes will always be clearly shown before payment is required, and no charges will ever be applied automatically without explicit parental authorization.</p>
 
         <h2 id="contact-info">9. Contact</h2>
         <p>Questions about privacy? Reach out to <strong>CodeShowOff</strong>:</p>
@@ -226,7 +231,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 Kuddle Kids v1.1.0</span>
+        <span>&copy; 2026 Kuddle Kids v1.2.0</span>
         <span>Developer: <a class="footer-dev-link" href="https://github.com/CodeShowOff" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>CodeShowOff on GitHub</a></span>
         <span>Zero ads &middot; Zero tracking &middot; Built for families</span>
       </div>
