@@ -180,7 +180,7 @@ const SUPPORT_EMAIL = 'mail.kuddlekids@gmail.com';
         `Name: ${name || '(not provided)'}`,
         `Reply Email: ${email || '(not provided)'}`,
         `Topic: ${topic}`,
-        `App Version: Kuddle Kids v1.0.0 (Windows)`,
+        `App Version: Kuddle Kids v1.2.2 (Windows / macOS)`,
         '',
         msg
       ].join('\n');

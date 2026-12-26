@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Support &amp; FAQ — Kuddle Kids</title>
-  <meta name="description" content="Setup guide, troubleshooting tips, Standard Child Windows Account instructions, and frequently asked questions for Kuddle Kids on Windows." />
+  <meta name="description" content="Setup guide, troubleshooting tips, Standard Child Account instructions, and frequently asked questions for Kuddle Kids on Windows and macOS." />
   <link rel="icon" type="image/png" href="/assets/logo.png" />
   <link rel="icon" href="/assets/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/logo.png" />
@@ -129,12 +129,12 @@
             </div>
             <span class="story-step-badge">Step 3</span>
             <h3>Start Kids Mode</h3>
-            <p>Click <strong>Kids Mode</strong> to launch fullscreen. Use <strong>Exit</strong> (top-right) + your PIN whenever you want Windows back.</p>
+            <p>Click <strong>Kids Mode</strong> to launch fullscreen. Use <strong>Exit</strong> (top-right) + your PIN whenever you want your desktop back.</p>
           </article>
         </div>
 
         <div class="callout callout-warn" style="max-width: 860px; margin: 28px auto 0;">
-          <strong>WebView2 Runtime requirement:</strong> Kuddle Kids uses the <strong>Microsoft Edge WebView2 Evergreen Runtime</strong> for offline HTML5 activities and Kids Browser. Windows 11 includes it out of the box; if missing on Windows 10, install it from <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/" target="_blank" rel="noopener noreferrer">Microsoft's official WebView2 page</a>.
+          <strong>Platform runtime notes:</strong> On <strong>Windows</strong>, Kuddle Kids uses the <strong>Microsoft Edge WebView2 Evergreen Runtime</strong> (included on Windows 11; if missing on Windows 10, install it from <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/" target="_blank" rel="noopener noreferrer">Microsoft's official WebView2 page</a>). On <strong>macOS 12+</strong> (Apple Silicon &amp; Intel), Kuddle uses Apple's built-in <strong>WKWebView</strong> — no extra runtime needed. For first launch of the ad-hoc signed <code>.dmg</code>, run <code>xattr -cr "/Applications/Kuddle Kids.app"</code> in Terminal or click <strong>System Settings &rarr; Privacy &amp; Security &rarr; Open Anyway</strong>.
         </div>
       </div>
     </section>
@@ -145,15 +145,15 @@
         <div class="child-account-box">
           <div>
             <span class="sticker-badge mint">Recommended Setup</span>
-            <h2>Pair with a Standard Windows Child Account</h2>
-            <p>Windows protects <code>Ctrl+Alt+Del</code> at the OS level. For complete separation between your personal folders and your child's play space on a shared PC:</p>
+            <h2>Pair with a Standard Child Account</h2>
+            <p>Operating systems protect system shortcuts like <code>Ctrl+Alt+Del</code> (Windows) at the OS level. For complete separation between your personal folders and your child's play space on a shared computer:</p>
             <ol style="padding-left: 20px; margin: 0 0 14px;">
-              <li>Open <strong>Windows Settings &rarr; Accounts &rarr; Family &amp; other users</strong> and add a <strong>Standard User</strong> account for your child.</li>
+              <li><strong>Windows:</strong> Open <strong>Windows Settings &rarr; Accounts &rarr; Family &amp; other users</strong> and add a <strong>Standard User</strong> account. <strong>macOS:</strong> Open <strong>System Settings &rarr; Users &amp; Groups</strong> and add a <strong>Standard</strong> account (and optionally grant <strong>Accessibility</strong> permission inside Kuddle's <strong>Parent Settings &rarr; Lockdown</strong> to block Spotlight &amp; Mission Control).</li>
               <li>Sign into the child account, open Kuddle Kids, create your Parent PIN, and pick approved websites.</li>
-              <li>In <strong>Settings &rarr; General</strong>, optionally enable <strong>Start with Windows</strong>.</li>
-              <li>In <strong>Settings &rarr; Security</strong>, optionally enable <strong>Automatically enter Kids Mode on startup</strong>.</li>
+              <li>In <strong>Settings &rarr; General</strong>, optionally enable auto-start at login.</li>
+              <li>In <strong>Settings &rarr; Security / General</strong>, optionally enable <strong>Enter Kids Mode directly on launch</strong>.</li>
             </ol>
-            <p style="margin: 0; font-size: 0.94rem;">Windows file permissions keep all parent folders in <code>C:\Users\&lt;Parent&gt;\</code> out of reach.</p>
+            <p style="margin: 0; font-size: 0.94rem;">OS file permissions keep all parent folders (<code>C:\Users\&lt;Parent&gt;\</code> or <code>/Users/&lt;Parent&gt;/</code>) out of reach.</p>
           </div>
           <div class="mini-pill-grid">
             <div class="mini-pill-box">
@@ -187,18 +187,18 @@
 
         <div class="trouble-grid">
           <article class="feature-card">
-            <h3>Alt+Tab or Win key is blocked while Kuddle is open</h3>
-            <p>That is intentional during Kids Mode so kids stay safely inside the playground. Click <strong>Exit</strong> in the top-right corner and enter your Parent PIN to return cleanly to Windows.</p>
+            <h3>System shortcuts are blocked while Kuddle is open</h3>
+            <p>That is intentional during Kids Mode so kids stay safely inside the playground (<code>Alt+Tab</code> / <code>Win</code> on Windows; <code>Cmd+Tab</code> / <code>Cmd+Q</code> / Dock on macOS). Click <strong>Exit</strong> in the top-right corner and enter your Parent PIN to return cleanly to your desktop.</p>
           </article>
 
           <article class="feature-card">
             <h3>The Recovery screen appeared after a crash</h3>
-            <p>If Kuddle Kids closes unexpectedly without a PIN exit, <code>KuddleRecovery.exe</code> displays a locked Recovery screen. Click <strong>Return to Kuddle</strong> to resume, or <strong>Open Windows Desktop</strong> and enter your PIN.</p>
+            <p>If Kuddle Kids closes unexpectedly without a PIN exit, <code>KuddleRecovery</code> displays a locked Recovery screen. Click <strong>Return to Kids Mode</strong> to resume, or unlock with your Parent PIN to return to your desktop.</p>
           </article>
 
           <article class="feature-card">
             <h3>I forgot my Parent PIN</h3>
-            <p>Kuddle Kids stores only a one-way salted <code>PBKDF2-SHA256</code> hash with no plaintext backdoor. Sign into an Administrator account, delete <code>%AppData%\Kuddle\launcher.json</code>, and relaunch Kuddle Kids to set a new PIN.</p>
+            <p>Kuddle Kids stores only a one-way salted <code>PBKDF2-SHA256</code> hash with no plaintext backdoor. Sign into an Administrator account, delete <code>launcher.json</code> inside <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> (macOS), and relaunch Kuddle Kids to set a new PIN.</p>
           </article>
 
           <article class="feature-card">
@@ -208,12 +208,12 @@
 
           <article class="feature-card">
             <h3>Activities show a blank screen or WebView2 prompt</h3>
-            <p>Make sure the <strong>Microsoft Edge WebView2 Evergreen Runtime</strong> is installed and up to date, then restart Kuddle Kids. You can also clear cached site data under <strong>Settings &rarr; Websites &rarr; Clear Browser Data</strong>.</p>
+            <p>On Windows, make sure the <strong>Microsoft Edge WebView2 Evergreen Runtime</strong> is installed and up to date, then restart Kuddle Kids. On macOS, if the app won't launch on first open, run <code>xattr -cr "/Applications/Kuddle Kids.app"</code> in Terminal. You can also clear cached site data under <strong>Settings &rarr; Websites &rarr; Clear Browser Data</strong>.</p>
           </article>
 
           <article class="feature-card">
             <h3>How do I uninstall or remove all data?</h3>
-            <p>Exit Kids Mode with your PIN, uninstall <strong>Kuddle Kids</strong> in <strong>Windows Settings &rarr; Apps</strong>, and optionally delete <code>%AppData%\Kuddle\</code> to remove saved drawings, settings, and logs.</p>
+            <p>Exit Kids Mode with your PIN, uninstall <strong>Kuddle Kids</strong> from <strong>Windows Settings &rarr; Apps</strong> (or drag <strong>Kuddle Kids.app</strong> to Trash on macOS), and optionally delete <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> and <code>~/Library/Logs/Kuddle/</code> (macOS).</p>
           </article>
         </div>
       </div>
@@ -234,7 +234,7 @@
               <span class="faq-chevron" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
-              All settings, drawings, progress, isolated WebView2 data, and logs stay strictly per-user inside <code>%AppData%\Kuddle\</code> (<code>launcher.json</code> and SQLite database <code>kuddle.db</code>).
+              All settings, drawings, progress, isolated browser data, and logs stay strictly per-user inside <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> (macOS) — with <code>launcher.json</code> and SQLite database <code>kuddle.db</code>.
             </div>
           </div>
 
@@ -250,11 +250,11 @@
 
           <div class="faq-item">
             <button class="faq-q" type="button" aria-expanded="false">
-              <span>Does Kuddle Kids require auto-startup or Registry changes?</span>
+              <span>Does Kuddle Kids require auto-startup or system changes?</span>
               <span class="faq-chevron" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
-              No. <strong>Start with Windows</strong> is off by default and optional. When enabled, Kuddle Kids writes only a per-user entry under <code>HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</code> and removes it when turned off.
+              No. Login auto-start is off by default and optional. When enabled, Kuddle Kids writes only a per-user entry under <code>HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</code> (Windows) or <code>~/Library/LaunchAgents/com.kuddle.kids.plist</code> (macOS) and removes it when turned off.
             </div>
           </div>
 
@@ -294,7 +294,7 @@
               <span class="faq-chevron" aria-hidden="true">+</span>
             </button>
             <div class="faq-a">
-              As of v1.2.0, Kuddle Kids has zero ads, zero subscriptions, and zero in-app purchases. Future versions may introduce a one-time purchase fee, paid features, or optional subscription plans, which will always be clearly shown before any payment is required.
+              As of v1.2.2, Kuddle Kids has zero ads, zero subscriptions, and zero in-app purchases. Future versions may introduce a one-time purchase fee, paid features, or optional subscription plans, which will always be clearly shown before any payment is required.
             </div>
           </div>
         </div>
@@ -323,7 +323,7 @@
             <img src="/assets/logo.png" alt="Kuddle Kids logo" width="36" height="36" />
             <span>Kuddle Kids</span>
           </a>
-          <p>A joyful, PIN-protected Kids Mode playground for shared Windows PCs.</p>
+          <p>A joyful, PIN-protected Kids Mode playground for shared Windows &amp; macOS computers.</p>
         </div>
 
         <div>
@@ -357,7 +357,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 Kuddle Kids v1.2.0</span>
+        <span>&copy; 2026 Kuddle Kids v1.2.2</span>
         <span>Developer: <a class="footer-dev-link" href="https://github.com/CodeShowOff" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>CodeShowOff on GitHub</a></span>
         <span>Zero ads &middot; Zero tracking &middot; Built for families</span>
       </div>
