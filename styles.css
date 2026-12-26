@@ -344,6 +344,40 @@ button, input, select, textarea {
   box-shadow: 0 1px 0 var(--border-strong);
 }
 
+.btn-disabled,
+.btn:disabled {
+  background: #e9eff8;
+  color: #64748b;
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 0 #cbd5e1;
+  cursor: not-allowed;
+  opacity: 0.92;
+  transform: none;
+}
+
+.btn-disabled:hover,
+.btn:disabled:hover,
+.btn-disabled:active,
+.btn:disabled:active {
+  transform: none;
+  filter: none;
+  box-shadow: 0 4px 0 #cbd5e1;
+}
+
+.coming-soon-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+
 /* ==========================================================================
    Storybook Badges & Section Titles
    ========================================================================== */
