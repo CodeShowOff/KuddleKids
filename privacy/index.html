@@ -11,22 +11,23 @@
   <link rel="canonical" href="https://kuddlekids.vercel.app/privacy" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="container nav-inner">
+    <div class="nav-shell">
       <a href="/" class="brand" aria-label="Kuddle Kids Home">
-        <img src="/assets/logo.png" alt="Kuddle Kids logo" width="38" height="38" />
+        <img src="/assets/logo.png" alt="Kuddle Kids logo" width="34" height="34" />
         <span>Kuddle Kids</span>
-        <span class="brand-pill">Ages 3–12</span>
       </a>
 
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
           <li><a href="/#worlds">Worlds</a></li>
-          <li><a href="/#preview">Inside App</a></li>
+          <li><a href="/#tour">App Tour</a></li>
           <li><a href="/#how">How It Works</a></li>
           <li><a href="/#parents">Parents</a></li>
           <li><a href="/support">Support</a></li>
@@ -35,38 +36,35 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="/#download" class="btn btn-warm btn-sm">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Get Kuddle Kids
+        <a href="/#download" class="btn btn-primary btn-sm" data-magnetic>
+          <span class="btn-inner">
+            Download
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+          </span>
         </a>
         <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container page-hero-grid">
-        <div>
-          <span class="sticker-badge mint">Legal &amp; Privacy</span>
-          <h1>Privacy Policy</h1>
-          <p>Kuddle Kids is a local-first Windows and macOS application for families. We never collect, track, sell, or upload personal information.</p>
-          <div class="page-meta">
-            <span><strong>Effective:</strong> December 26, 2026</span>
-            <span><strong>Publisher:</strong> CodeShowOff</span>
-            <button type="button" class="btn btn-secondary btn-sm no-print" data-print style="padding: 6px 14px; font-size: 0.84rem;">Print / Save PDF</button>
+    <section class="sub-hero">
+      <div class="container">
+        <div class="sub-hero-grid">
+          <div>
+            <span class="kicker mint">Legal &amp; Privacy</span>
+            <h1>Privacy Policy.</h1>
           </div>
-        </div>
-
-        <div class="page-hero-art" aria-hidden="true">
-          <svg viewBox="0 0 220 180" fill="none">
-            <path d="M110 18L50 42v42c0 38 25 66 60 76 35-10 60-38 60-76V42L110 18z" fill="#6EE7B7" stroke="#059669" stroke-width="5"/>
-            <rect x="86" y="76" width="48" height="40" rx="11" fill="#FFFFFF"/>
-            <path d="M96 76v-12a14 14 0 0 1 28 0v12" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
-            <circle cx="110" cy="94" r="5" fill="#059669"/>
-          </svg>
+          <div>
+            <p>Kuddle Kids is a local-first Windows and macOS application for families. We never collect, track, sell, or upload personal information.</p>
+            <div class="sub-meta-bar">
+              <span class="sub-jump-link" style="cursor:default;">Effective: Dec 26, 2026</span>
+              <span class="sub-jump-link" style="cursor:default;">Publisher: CodeShowOff</span>
+              <button type="button" class="btn btn-outline btn-sm no-print" data-print>Print / Save PDF</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -82,23 +80,24 @@
           <li><a href="#permissions">5. System Permissions</a></li>
           <li><a href="#manage">6. Deleting Your Data</a></li>
           <li><a href="#changes">7. Policy Updates</a></li>
-          <li><a href="#contact-info">8. Contact</a></li>
+          <li><a href="#pricing">8. Pricing &amp; Future Updates</a></li>
+          <li><a href="#contact-info">9. Contact</a></li>
         </ul>
       </aside>
 
       <article class="doc-body">
         <div class="summary-strip">
-          <div class="summary-pill">
+          <div class="summary-box">
             <strong>No Data Collected</strong>
             <span>Zero accounts, zero analytics, zero telemetry, zero ads.</span>
           </div>
-          <div class="summary-pill">
+          <div class="summary-box">
             <strong>100% Local Storage</strong>
-            <span>Everything stays locally under <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> (macOS).</span>
+            <span>Stored under <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> (macOS).</span>
           </div>
-          <div class="summary-pill">
+          <div class="summary-box">
             <strong>Parent Controlled</strong>
-            <span>You choose every approved website and delete data anytime.</span>
+            <span>You choose every approved site and delete data anytime.</span>
           </div>
         </div>
 
@@ -122,7 +121,7 @@
           <li><strong>Lockdown Marker (<code>lockdown-state.json</code>):</strong> Tracks optional parent-enabled lockdown policies so they restore cleanly on unlock or recovery.</li>
         </ul>
 
-        <div class="callout callout-green">
+        <div class="callout green">
           Kuddle Kids does <strong>not</strong> scan, modify, delete, or upload personal files outside its app data folder.
         </div>
 
@@ -177,33 +176,28 @@
     </div>
   </main>
 
-  <svg class="meadow-hills-svg" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="background:var(--cream);">
-    <path d="M0,45 Q360,5 720,40 T1440,30 L1440,80 L0,80 Z" fill="#7ED957"/>
-    <path d="M0,60 Q400,20 820,52 T1440,48 L1440,80 L0,80 Z" fill="#5CC247"/>
-  </svg>
-
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
+        <div class="footer-about">
           <a href="/" class="footer-brand">
-            <img src="/assets/logo.png" alt="Kuddle Kids logo" width="36" height="36" />
+            <img src="/assets/logo.png" alt="Kuddle Kids logo" width="34" height="34" />
             <span>Kuddle Kids</span>
           </a>
           <p>A joyful, PIN-protected Kids Mode playground for shared Windows &amp; macOS computers.</p>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Explore</h3>
           <ul>
             <li><a href="/#worlds">Kids Worlds</a></li>
-            <li><a href="/#preview">Screenshots</a></li>
+            <li><a href="/#tour">App Tour</a></li>
             <li><a href="/#how">How It Works</a></li>
             <li><a href="/#parents">Parent Controls</a></li>
           </ul>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Help</h3>
           <ul>
             <li><a href="/support">Support &amp; FAQ</a></li>
@@ -213,7 +207,7 @@
           </ul>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Legal</h3>
           <ul>
             <li><a href="/privacy">Privacy Policy</a></li>
@@ -223,14 +217,16 @@
         </div>
       </div>
 
+      <div class="footer-wordmark" aria-hidden="true">Kuddle Kids</div>
+
       <div class="footer-bottom">
         <span>&copy; 2026 Kuddle Kids v1.2.2</span>
-        <span>Developer: <a class="footer-dev-link" href="https://github.com/CodeShowOff" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>CodeShowOff on GitHub</a></span>
-        <span>Zero ads &middot; Zero tracking &middot; Built for families</span>
+        <span>Built by <a class="footer-dev-link" href="https://github.com/CodeShowOff" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>CodeShowOff</a></span>
+        <span>Zero ads &middot; Zero tracking &middot; Local first</span>
       </div>
     </div>
   </footer>
 
-  <script src="/app.js"></script>
+  <script defer src="/app.js"></script>
 </body>
 </html>

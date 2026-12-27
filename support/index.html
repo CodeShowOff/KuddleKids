@@ -11,22 +11,23 @@
   <link rel="canonical" href="https://kuddlekids.vercel.app/support" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="container nav-inner">
+    <div class="nav-shell">
       <a href="/" class="brand" aria-label="Kuddle Kids Home">
-        <img src="/assets/logo.png" alt="Kuddle Kids logo" width="38" height="38" />
+        <img src="/assets/logo.png" alt="Kuddle Kids logo" width="34" height="34" />
         <span>Kuddle Kids</span>
-        <span class="brand-pill">Ages 3–12</span>
       </a>
 
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
           <li><a href="/#worlds">Worlds</a></li>
-          <li><a href="/#preview">Inside App</a></li>
+          <li><a href="/#tour">App Tour</a></li>
           <li><a href="/#how">How It Works</a></li>
           <li><a href="/#parents">Parents</a></li>
           <li><a href="/support" class="active">Support</a></li>
@@ -35,134 +36,111 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="/#download" class="btn btn-warm btn-sm">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Get Kuddle Kids
+        <a href="/#download" class="btn btn-primary btn-sm" data-magnetic>
+          <span class="btn-inner">
+            Download
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+          </span>
         </a>
         <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container page-hero-grid">
-        <div>
-          <span class="sticker-badge">Support Center</span>
-          <h1>How can we help?</h1>
-          <p>Quick-start setup steps, child account tips, troubleshooting, and answers to common parent questions.</p>
-          <div class="page-meta">
-            <a href="#quick-start" class="btn btn-secondary btn-sm">Quick Start</a>
-            <a href="#child-account" class="btn btn-secondary btn-sm">Child Account</a>
-            <a href="#troubleshooting" class="btn btn-secondary btn-sm">Troubleshooting</a>
-            <a href="#faq" class="btn btn-secondary btn-sm">FAQ</a>
-            <a href="/contact" class="btn btn-primary btn-sm">Ask Us</a>
+    <section class="sub-hero">
+      <div class="container">
+        <div class="sub-hero-grid">
+          <div>
+            <span class="kicker sky">Support Center</span>
+            <h1>Setup, fixes, and straight answers.</h1>
           </div>
-        </div>
-
-        <div class="page-hero-art" aria-hidden="true">
-          <!-- Cute Lifebuoy + Star Illustration -->
-          <svg viewBox="0 0 220 180" fill="none">
-            <circle cx="110" cy="90" r="58" fill="#FFFFFF" stroke="#FF5F6D" stroke-width="22"/>
-            <circle cx="110" cy="90" r="36" fill="#E9F7FF" stroke="#BAE6FD" stroke-width="3"/>
-            <path d="M110 20v24M110 136v24M40 90h24M156 90h24" stroke="#FFD447" stroke-width="14" stroke-linecap="round"/>
-            <path d="M168 34l5 10 11 2-8 7 2 11-10-5-10 5 2-11-8-7 11-2z" fill="#FFD447"/>
-            <circle cx="42" cy="40" r="8" fill="#38BDF8"/>
-          </svg>
+          <div>
+            <p>Setup steps, child account tips, and quick fixes.</p>
+            <div class="sub-meta-bar">
+              <a href="#quick-start" class="sub-jump-link">01 Quick Start</a>
+              <a href="#child-account" class="sub-jump-link">02 Child Account</a>
+              <a href="#troubleshooting" class="sub-jump-link">03 Troubleshooting</a>
+              <a href="#faq" class="sub-jump-link">04 FAQ</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Quick Start -->
-    <section class="section section-cream" id="quick-start">
+    <!-- Quick Start Ledger -->
+    <section class="band band-white" id="quick-start">
       <div class="container">
-        <div class="section-head">
-          <span class="sticker-badge warm">Getting Started</span>
-          <h2>First-run setup checklist</h2>
-          <p>Takes under two minutes before handing the PC to your child.</p>
+        <div class="band-head" data-reveal>
+          <div>
+            <span class="kicker">01 / Getting Started</span>
+            <h2>First-run setup checklist.</h2>
+          </div>
+          <p>Under two minutes to set up.</p>
         </div>
 
-        <div class="storybook-grid">
-          <article class="story-panel">
-            <div class="story-art" style="background:linear-gradient(135deg,#FFE6E6,#FFF2D6);" aria-hidden="true">
-              <svg viewBox="0 0 280 160" fill="none">
-                <rect x="92" y="54" width="96" height="72" rx="18" fill="#FF5F6D" stroke="#fff" stroke-width="3"/>
-                <path d="M114 54V42a26 26 0 0 1 52 0v12" stroke="#F59E0B" stroke-width="9" stroke-linecap="round"/>
-                <circle cx="140" cy="86" r="9" fill="#FFF7DF"/>
-                <rect x="136" y="88" width="8" height="18" rx="4" fill="#FFF7DF"/>
-              </svg>
-            </div>
-            <span class="story-step-badge">Step 1</span>
-            <h3>Create Your Parent PIN</h3>
-            <p>On first launch, pick and confirm your own private PIN (4+ characters) right inside the Parent Entry screen.</p>
+        <div class="steps-ledger" data-reveal>
+          <article class="step-col" style="--step-color:var(--coral-deep);">
+            <span class="step-num">STEP 01</span>
+            <h3>Create your PIN</h3>
+            <p>Pick a private 4+ character PIN on first launch.</p>
           </article>
 
-          <article class="story-panel">
-            <div class="story-art" style="background:linear-gradient(135deg,#DCF4FF,#E7FAEE);" aria-hidden="true">
-              <svg viewBox="0 0 280 160" fill="none">
-                <circle cx="110" cy="80" r="34" fill="#FFFFFF" stroke="#38BDF8" stroke-width="5"/>
-                <path d="M110 60v20l14 9" stroke="#1E2A44" stroke-width="4.5" stroke-linecap="round"/>
-                <circle cx="178" cy="84" r="30" fill="#6EE7B7" stroke="#059669" stroke-width="4"/>
-                <path d="M166 84l8 8 16-16" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <span class="story-step-badge">Step 2</span>
-            <h3>Pick Timers &amp; Websites</h3>
-            <p>Choose session &amp; daily limits in <strong>Kids &amp; Timer</strong> and toggle approved <code>https://</code> sites in <strong>Websites</strong>.</p>
+          <article class="step-col" style="--step-color:var(--mint-deep);">
+            <span class="step-num">STEP 02</span>
+            <h3>Pick timers &amp; sites</h3>
+            <p>Set time limits and allow HTTPS sites in <strong>Settings</strong>.</p>
           </article>
 
-          <article class="story-panel">
-            <div class="story-art" style="background:linear-gradient(135deg,#E2FAEE,#E8F4FF);" aria-hidden="true">
-              <svg viewBox="0 0 280 160" fill="none">
-                <rect x="78" y="34" width="124" height="82" rx="16" fill="#FFFFFF" stroke="#22C55E" stroke-width="4"/>
-                <polygon points="128,58 160,75 128,92" fill="#22C55E"/>
-              </svg>
-            </div>
-            <span class="story-step-badge">Step 3</span>
+          <article class="step-col" style="--step-color:var(--iris-deep);">
+            <span class="step-num">STEP 03</span>
             <h3>Start Kids Mode</h3>
-            <p>Click <strong>Kids Mode</strong> to launch fullscreen. Use <strong>Exit</strong> (top-right) + your PIN whenever you want your desktop back.</p>
+            <p>Click <strong>Exit</strong> + your PIN to return to desktop.</p>
           </article>
         </div>
 
-        <div class="callout callout-warn" style="max-width: 860px; margin: 28px auto 0;">
-          <strong>Platform runtime notes:</strong> On <strong>Windows</strong>, Kuddle Kids uses the <strong>Microsoft Edge WebView2 Evergreen Runtime</strong> (included on Windows 11; if missing on Windows 10, install it from <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/" target="_blank" rel="noopener noreferrer">Microsoft's official WebView2 page</a>). On <strong>macOS 12+</strong> (Apple Silicon &amp; Intel — <em>coming soon</em>), Kuddle uses Apple's built-in <strong>WKWebView</strong> — no extra runtime needed. For first launch of the ad-hoc signed <code>.dmg</code>, run <code>xattr -cr "/Applications/Kuddle Kids.app"</code> in Terminal or click <strong>System Settings &rarr; Privacy &amp; Security &rarr; Open Anyway</strong>.
+        <div class="callout warn" style="max-width: 820px; margin-top: 28px;">
+          <strong>Platform runtime notes:</strong> On <strong>Windows</strong>, Kuddle Kids uses the <strong>Microsoft Edge WebView2 Evergreen Runtime</strong> (included on Windows 11; if missing on Windows 10, install it from <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/" target="_blank" rel="noopener noreferrer">Microsoft's official WebView2 page</a>). On <strong>macOS 12+</strong> (Apple Silicon &amp; Intel — <em>coming soon</em>), Kuddle uses Apple's built-in <strong>WKWebView</strong>. For first launch of an ad-hoc signed <code>.dmg</code>, run <code>xattr -cr "/Applications/Kuddle Kids.app"</code> in Terminal or click <strong>System Settings &rarr; Privacy &amp; Security &rarr; Open Anyway</strong>.
         </div>
       </div>
     </section>
 
     <!-- Child Account Guide -->
-    <section class="section section-sky" id="child-account">
+    <section class="band band-paper" id="child-account">
       <div class="container">
-        <div class="child-account-box">
+        <div class="guide-split" data-reveal>
           <div>
-            <span class="sticker-badge mint">Recommended Setup</span>
-            <h2>Pair with a Standard Child Account</h2>
-            <p>Operating systems protect system shortcuts like <code>Ctrl+Alt+Del</code> (Windows) at the OS level. For complete separation between your personal folders and your child's play space on a shared computer:</p>
-            <ol style="padding-left: 20px; margin: 0 0 14px;">
-              <li><strong>Windows:</strong> Open <strong>Windows Settings &rarr; Accounts &rarr; Family &amp; other users</strong> and add a <strong>Standard User</strong> account. <strong>macOS:</strong> Open <strong>System Settings &rarr; Users &amp; Groups</strong> and add a <strong>Standard</strong> account (and optionally grant <strong>Accessibility</strong> permission inside Kuddle's <strong>Parent Settings &rarr; Lockdown</strong> to block Spotlight &amp; Mission Control).</li>
+            <span class="kicker mint">02 / Recommended Setup</span>
+            <h2>Pair with a Standard Child Account.</h2>
+            <p style="color:var(--ink-2); max-width:62ch;">
+              Operating systems protect shortcuts like <kbd>Ctrl+Alt+Del</kbd> at the OS level. For true isolation between your personal folders and your child's play space on a shared PC:
+            </p>
+            <ol>
+              <li><strong>Windows:</strong> Open <strong>Windows Settings &rarr; Accounts &rarr; Family &amp; other users</strong> and add a <strong>Standard User</strong> account. <strong>macOS:</strong> Open <strong>System Settings &rarr; Users &amp; Groups</strong> and add a <strong>Standard</strong> account (optionally grant <strong>Accessibility</strong> permission inside Kuddle's <strong>Parent Settings &rarr; Lockdown</strong> to block Spotlight &amp; Mission Control).</li>
               <li>Sign into the child account, open Kuddle Kids, create your Parent PIN, and pick approved websites.</li>
               <li>In <strong>Settings &rarr; General</strong>, optionally enable auto-start at login.</li>
               <li>In <strong>Settings &rarr; Security / General</strong>, optionally enable <strong>Enter Kids Mode directly on launch</strong>.</li>
             </ol>
-            <p style="margin: 0; font-size: 0.94rem;">OS file permissions keep all parent folders (<code>C:\Users\&lt;Parent&gt;\</code> or <code>/Users/&lt;Parent&gt;/</code>) out of reach.</p>
+            <p style="font-size:0.9rem; color:var(--ink-3);">OS file permissions keep all parent folders (<code>C:\Users\&lt;Parent&gt;\</code> or <code>/Users/&lt;Parent&gt;/</code>) completely out of reach.</p>
           </div>
-          <div class="mini-pill-grid">
-            <div class="mini-pill-box">
+
+          <div class="guide-spec-bento">
+            <div class="guide-spec mint">
               <strong>Standard</strong>
               <span>Non-admin child login</span>
             </div>
-            <div class="mini-pill-box">
+            <div class="guide-spec">
               <strong>NTFS</strong>
               <span>Isolates parent folders</span>
             </div>
-            <div class="mini-pill-box">
+            <div class="guide-spec sun">
               <strong>Auto-Start</strong>
               <span>Optional at sign-in</span>
             </div>
-            <div class="mini-pill-box">
-              <strong>Safe</strong>
+            <div class="guide-spec">
+              <strong>Safe Exit</strong>
               <span>Never kills Explorer</span>
             </div>
           </div>
@@ -170,41 +148,44 @@
       </div>
     </section>
 
-    <!-- Troubleshooting -->
-    <section class="section section-butter" id="troubleshooting">
+    <!-- Troubleshooting Hairline Ledger -->
+    <section class="band band-white" id="troubleshooting">
       <div class="container">
-        <div class="section-head">
-          <span class="sticker-badge warm">Troubleshooting</span>
-          <h2>Common issues &amp; quick fixes</h2>
+        <div class="band-head" data-reveal>
+          <div>
+            <span class="kicker">03 / Troubleshooting</span>
+            <h2>Common issues &amp; quick fixes.</h2>
+          </div>
+          <p>Quick fixes below — or email us with your OS.</p>
         </div>
 
-        <div class="trouble-grid">
-          <article class="feature-card">
+        <div class="issue-ledger" data-reveal>
+          <article class="issue-item">
             <h3>System shortcuts are blocked while Kuddle is open</h3>
-            <p>That is intentional during Kids Mode so kids stay safely inside the playground (<code>Alt+Tab</code> / <code>Win</code> on Windows; <code>Cmd+Tab</code> / <code>Cmd+Q</code> / Dock on macOS). Click <strong>Exit</strong> in the top-right corner and enter your Parent PIN to return cleanly to your desktop.</p>
+            <p>That is intentional during Kids Mode so kids stay safely inside the playground (<kbd>Alt+Tab</kbd> / <kbd>Win</kbd> on Windows; <kbd>Cmd+Tab</kbd> / <kbd>Cmd+Q</kbd> / Dock on macOS). Click <strong>Exit</strong> in the top-right corner and enter your Parent PIN to return cleanly to your desktop.</p>
           </article>
 
-          <article class="feature-card">
+          <article class="issue-item">
             <h3>The Recovery screen appeared after a crash</h3>
             <p>If Kuddle Kids closes unexpectedly without a PIN exit, <code>KuddleRecovery</code> displays a locked Recovery screen. Click <strong>Return to Kids Mode</strong> to resume, or unlock with your Parent PIN to return to your desktop.</p>
           </article>
 
-          <article class="feature-card">
+          <article class="issue-item">
             <h3>I forgot my Parent PIN</h3>
             <p>Kuddle Kids stores only a one-way salted <code>PBKDF2-SHA256</code> hash with no plaintext backdoor. Sign into an Administrator account, delete <code>launcher.json</code> inside <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> (macOS), and relaunch Kuddle Kids to set a new PIN.</p>
           </article>
 
-          <article class="feature-card">
+          <article class="issue-item">
             <h3>A website won't open in Kids Browser</h3>
             <p>Kids Browser allows only parent-enabled <code>https://</code> websites. Sign-in domains (<code>accounts.google.com</code>, <code>login.microsoftonline.com</code>), general <code>youtube.com</code>, popups, and file downloads are blocked for safety.</p>
           </article>
 
-          <article class="feature-card">
+          <article class="issue-item">
             <h3>Activities show a blank screen or WebView2 prompt</h3>
-            <p>On Windows, make sure the <strong>Microsoft Edge WebView2 Evergreen Runtime</strong> is installed and up to date, then restart Kuddle Kids. On macOS, if the app won't launch on first open, run <code>xattr -cr "/Applications/Kuddle Kids.app"</code> in Terminal. You can also clear cached site data under <strong>Settings &rarr; Websites &rarr; Clear Browser Data</strong>.</p>
+            <p>On Windows, ensure the <strong>Microsoft Edge WebView2 Evergreen Runtime</strong> is installed and up to date, then restart Kuddle Kids. On macOS, run <code>xattr -cr "/Applications/Kuddle Kids.app"</code> in Terminal on first launch. You can also clear cached site data under <strong>Settings &rarr; Websites &rarr; Clear Browser Data</strong>.</p>
           </article>
 
-          <article class="feature-card">
+          <article class="issue-item">
             <h3>How do I uninstall or remove all data?</h3>
             <p>Exit Kids Mode with your PIN, uninstall <strong>Kuddle Kids</strong> from <strong>Windows Settings &rarr; Apps</strong> (or drag <strong>Kuddle Kids.app</strong> to Trash on macOS), and optionally delete <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> and <code>~/Library/Logs/Kuddle/</code> (macOS).</p>
           </article>
@@ -213,123 +194,146 @@
     </section>
 
     <!-- FAQ -->
-    <section class="section section-mint" id="faq">
+    <section class="band band-warm" id="faq">
       <div class="container">
-        <div class="section-head">
-          <span class="sticker-badge mint">FAQ</span>
-          <h2>Quick answers for parents</h2>
+        <div class="band-head" data-reveal>
+          <div>
+            <span class="kicker iris">04 / FAQ</span>
+            <h2>Quick answers for parents.</h2>
+          </div>
+          <p>Still stuck? Write to us anytime via the Contact page.</p>
         </div>
 
-        <div class="faq-list">
+        <div class="faq-list" data-reveal>
           <div class="faq-item open">
             <button class="faq-q" type="button" aria-expanded="true">
               <span>Where is my configuration and data stored?</span>
-              <span class="faq-chevron" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-a">
-              All settings, drawings, progress, isolated browser data, and logs stay strictly per-user inside <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> (macOS) — with <code>launcher.json</code> and SQLite database <code>kuddle.db</code>.
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <div class="faq-a">
+                  All settings, drawings, progress, isolated browser data, and logs stay strictly per-user inside <code>%AppData%\Kuddle\</code> (Windows) or <code>~/Library/Application Support/Kuddle/</code> (macOS) — with <code>launcher.json</code> and SQLite database <code>kuddle.db</code>.
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" type="button" aria-expanded="false">
               <span>Is my Parent PIN stored in plaintext?</span>
-              <span class="faq-chevron" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-a">
-              No. There is no default PIN—you create your own private PIN on first launch, and it is stored only as a salted <code>PBKDF2-SHA256</code> hash (210,000 iterations) with brute-force cooldowns.
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <div class="faq-a">
+                  No. There is no default PIN — you create your own private PIN on first launch, and it is stored only as a salted <code>PBKDF2-SHA256</code> hash (210,000 iterations) with brute-force cooldowns.
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" type="button" aria-expanded="false">
               <span>Does Kuddle Kids require auto-startup or system changes?</span>
-              <span class="faq-chevron" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-a">
-              No. Login auto-start is off by default and optional. When enabled, Kuddle Kids writes only a per-user entry under <code>HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</code> (Windows) or <code>~/Library/LaunchAgents/com.kuddle.kids.plist</code> (macOS) and removes it when turned off.
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <div class="faq-a">
+                  No. Login auto-start is off by default and optional. When enabled, Kuddle Kids writes only a per-user entry under <code>HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</code> (Windows) or <code>~/Library/LaunchAgents/com.kuddle.kids.plist</code> (macOS) and removes it when turned off.
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" type="button" aria-expanded="false">
               <span>Does Kuddle Kids kill explorer.exe or close my background apps?</span>
-              <span class="faq-chevron" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-a">
-              No. Kuddle Kids hides the taskbar during Kids Mode and restores everything cleanly when you unlock with your PIN.
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <div class="faq-a">
+                  No. Kuddle Kids hides the taskbar during Kids Mode and restores everything cleanly when you unlock with your PIN.
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" type="button" aria-expanded="false">
               <span>Does Kuddle Kids work offline?</span>
-              <span class="faq-chevron" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-a">
-              Yes! All games, Create Studio tools, learning lessons, illustrated storybooks, music apps, and all 8 UI languages work 100% offline. Internet is only used for parent-approved websites inside Watch &amp; Explore.
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <div class="faq-a">
+                  Yes. All games, Create Studio tools, learning lessons, illustrated storybooks, music apps, and all 8 UI languages work 100% offline. Internet is only used for parent-approved websites inside Watch &amp; Explore.
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" type="button" aria-expanded="false">
               <span>Why does Kuddle Kids ask for microphone permission?</span>
-              <span class="faq-chevron" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-a">
-              Microphone access is <strong>optional</strong> and used strictly inside the built-in offline <strong>Pocket Buddy</strong> game so your child can hear funny pitch-shifted voice echoes. Audio stays only in temporary memory (RAM), is <strong>never</strong> recorded, saved to disk, or uploaded, and all external websites and other activities remain blocked from using the microphone.
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <div class="faq-a">
+                  Microphone access is <strong>optional</strong> and used strictly inside the built-in offline <strong>Pocket Buddy</strong> game so your child can hear funny pitch-shifted voice echoes. Audio stays only in temporary memory (RAM), is <strong>never</strong> recorded, saved to disk, or uploaded, and all external websites and other activities remain blocked from using the microphone.
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-q" type="button" aria-expanded="false">
               <span>Is there any cost, ads, or subscriptions?</span>
-              <span class="faq-chevron" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-a">
-              As of v1.2.2, Kuddle Kids has zero ads, zero subscriptions, and zero in-app purchases. Future versions may introduce a one-time purchase fee, paid features, or optional subscription plans, which will always be clearly shown before any payment is required.
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <div class="faq-a">
+                  As of v1.2.2, Kuddle Kids has zero ads, zero subscriptions, and zero in-app purchases. Future versions may introduce a one-time purchase fee, paid features, or optional subscription plans, which will always be clearly shown before any payment is required.
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
-        <div style="text-align: center; margin-top: 34px;">
-          <p style="color: var(--ink-secondary); font-weight:700; margin-bottom: 14px;">Still need a hand?</p>
-          <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 12px;">
-            <a href="/contact" class="btn btn-warm">Contact Support</a>
-            <a href="/privacy" class="btn btn-secondary">Privacy Policy</a>
-          </div>
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:34px;">
+          <a href="/contact" class="btn btn-coral">Contact Support</a>
+          <a href="/privacy" class="btn btn-outline">Read Privacy Policy</a>
         </div>
       </div>
     </section>
   </main>
 
-  <svg class="meadow-hills-svg" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="background:var(--mint-bg);">
-    <path d="M0,45 Q360,5 720,40 T1440,30 L1440,80 L0,80 Z" fill="#7ED957"/>
-    <path d="M0,60 Q400,20 820,52 T1440,48 L1440,80 L0,80 Z" fill="#5CC247"/>
-  </svg>
-
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
+        <div class="footer-about">
           <a href="/" class="footer-brand">
-            <img src="/assets/logo.png" alt="Kuddle Kids logo" width="36" height="36" />
+            <img src="/assets/logo.png" alt="Kuddle Kids logo" width="34" height="34" />
             <span>Kuddle Kids</span>
           </a>
           <p>A joyful, PIN-protected Kids Mode playground for shared Windows &amp; macOS computers.</p>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Explore</h3>
           <ul>
             <li><a href="/#worlds">Kids Worlds</a></li>
-            <li><a href="/#preview">Screenshots</a></li>
+            <li><a href="/#tour">App Tour</a></li>
             <li><a href="/#how">How It Works</a></li>
             <li><a href="/#parents">Parent Controls</a></li>
           </ul>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Help</h3>
           <ul>
             <li><a href="/support">Support &amp; FAQ</a></li>
@@ -339,7 +343,7 @@
           </ul>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Legal</h3>
           <ul>
             <li><a href="/privacy">Privacy Policy</a></li>
@@ -349,14 +353,16 @@
         </div>
       </div>
 
+      <div class="footer-wordmark" aria-hidden="true">Kuddle Kids</div>
+
       <div class="footer-bottom">
         <span>&copy; 2026 Kuddle Kids v1.2.2</span>
-        <span>Developer: <a class="footer-dev-link" href="https://github.com/CodeShowOff" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>CodeShowOff on GitHub</a></span>
-        <span>Zero ads &middot; Zero tracking &middot; Built for families</span>
+        <span>Built by <a class="footer-dev-link" href="https://github.com/CodeShowOff" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>CodeShowOff</a></span>
+        <span>Zero ads &middot; Zero tracking &middot; Local first</span>
       </div>
     </div>
   </footer>
 
-  <script src="/app.js"></script>
+  <script defer src="/app.js"></script>
 </body>
 </html>

@@ -17,22 +17,23 @@
   <link rel="canonical" href="https://kuddlekids.vercel.app/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="container nav-inner">
+    <div class="nav-shell">
       <a href="/" class="brand" aria-label="Kuddle Kids Home">
-        <img src="/assets/logo.png" alt="Kuddle Kids logo" width="38" height="38" />
+        <img src="/assets/logo.png" alt="Kuddle Kids logo" width="34" height="34" />
         <span>Kuddle Kids</span>
-        <span class="brand-pill">Ages 3–12</span>
       </a>
 
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
           <li><a href="#worlds">Worlds</a></li>
-          <li><a href="#preview">Inside App</a></li>
+          <li><a href="#tour">App Tour</a></li>
           <li><a href="#how">How It Works</a></li>
           <li><a href="#parents">Parents</a></li>
           <li><a href="/support">Support</a></li>
@@ -41,682 +42,556 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="#download" class="btn btn-warm btn-sm">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Get Kuddle Kids
+        <a href="#download" class="btn btn-primary btn-sm" data-magnetic>
+          <span class="btn-inner">
+            Download
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+          </span>
         </a>
         <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero World -->
-    <section class="hero-world">
-      <div class="hero-decor" aria-hidden="true">
-        <!-- Happy Sun -->
-        <svg class="decor-sun anim-twinkle" viewBox="0 0 90 90" fill="none">
-          <circle cx="45" cy="45" r="24" fill="#FFD447" stroke="#F59E0B" stroke-width="3"/>
-          <circle cx="37" cy="42" r="2.8" fill="#513200"/>
-          <circle cx="53" cy="42" r="2.8" fill="#513200"/>
-          <path d="M38 50c3 4 11 4 14 0" stroke="#513200" stroke-width="2.8" stroke-linecap="round"/>
-          <path d="M45 6v10M45 74v10M6 45h10M74 45h10M17 17l7 7M66 66l7 7M73 17l-7 7M24 66l-7 7" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
-        </svg>
-
-        <!-- Hot Air Balloon Left -->
-        <svg class="decor-balloon-left anim-float" viewBox="0 0 110 140" fill="none">
-          <ellipse cx="55" cy="52" rx="38" ry="44" fill="#FF7B89" stroke="#FFFFFF" stroke-width="3"/>
-          <path d="M55 8c-16 14-16 74 0 88M55 8c16 14 16 74 0 88" fill="#FFD447" opacity="0.88"/>
-          <path d="M55 8c-6 14-6 74 0 88" stroke="#FFFFFF" stroke-width="2.5"/>
-          <path d="M38 93l6 17h22l6-17" stroke="#A16207" stroke-width="2.8" stroke-linecap="round"/>
-          <rect x="40" y="109" width="30" height="18" rx="5" fill="#F59E0B" stroke="#92400E" stroke-width="2.5"/>
-          <circle cx="20" cy="24" r="4" fill="#FFFFFF"/>
-          <circle cx="92" cy="18" r="3" fill="#FFD447"/>
-        </svg>
-
-        <!-- Hot Air Balloon Right -->
-        <svg class="decor-balloon-right anim-drift" viewBox="0 0 120 150" fill="none">
-          <ellipse cx="60" cy="56" rx="40" ry="46" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3"/>
-          <path d="M60 10c-18 16-18 76 0 92" fill="#A78BFA"/>
-          <path d="M60 10c18 16 18 76 0 92" fill="#34D399"/>
-          <path d="M44 98l6 18h20l6-18" stroke="#92400E" stroke-width="2.8" stroke-linecap="round"/>
-          <rect x="45" y="115" width="30" height="19" rx="5" fill="#FB923C" stroke="#9A3412" stroke-width="2.5"/>
-        </svg>
-      </div>
-
-      <div class="container hero-inner">
+    <!-- Hero — Editorial Anchor + Interactive Playroom Bento Mosaic -->
+    <section class="hero">
+      <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="sticker-badge warm">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 7L12 17.7 5.8 21l1.2-7-5-4.8 7.1-1z"/></svg>
-            Made for Kids 3–12 &middot; Windows 10/11 &amp; macOS
-          </span>
-
-          <h1>A Happy, Safe <span class="title-highlight">Kids Playground</span> on Your Family Computer</h1>
-
+          <span class="kicker">Ages 3–12 &middot; Windows 10/11 &amp; macOS</span>
+          <h1 class="hero-title">Turn the family PC into a <em>safe kids world</em>.</h1>
           <p class="hero-lead">
-            Games, drawing, storybooks, music &amp; learning — all inside one colorful world locked safely with your Parent PIN.
+            Games, art, stories, music, and safe sites — locked behind your Parent PIN.
           </p>
-
           <div class="hero-actions">
-            <a href="#download" class="btn btn-warm btn-lg">
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-              Get Kuddle Kids
+            <a href="https://apps.microsoft.com/detail/9N7B0B65PJ7Z?referrer=website" target="_blank" rel="noopener noreferrer" class="btn btn-coral btn-lg" data-store-link data-magnetic>
+              <span class="btn-inner">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+                Get for Windows
+              </span>
             </a>
-            <a href="#preview" class="btn btn-sunny btn-lg">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-              Peek Inside
+            <a href="#tour" class="btn btn-outline btn-lg" data-magnetic>
+              <span class="btn-inner">Take the Tour</span>
             </a>
           </div>
-
-          <div class="hero-stickers">
-            <span class="mini-sticker">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="#22C55E" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-              100% Offline Fun
-            </span>
-            <span class="mini-sticker">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF5F6D" aria-hidden="true"><path d="M12 21s-7-4.5-9.2-9C1 8.5 3.3 5 6.8 5c2 0 3.7 1 5.2 2.7C13.5 6 15.2 5 17.2 5 20.7 5 23 8.5 21.2 12 19 16.5 12 21 12 21z"/></svg>
-              Zero Ads or Tracking
-            </span>
-            <span class="mini-sticker">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="#1EA7F2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="#1EA7F2" stroke-width="2.5"/></svg>
-              Parent PIN Locked
-            </span>
+          <div class="hero-meta-row">
+            <span><i class="meta-swatch" style="background:var(--mint);"></i>100% offline core</span>
+            <span><i class="meta-swatch" style="background:var(--coral);"></i>Zero ads or tracking</span>
+            <span><i class="meta-swatch" style="background:var(--iris);"></i>v1.2.2</span>
           </div>
         </div>
 
-        <div class="hero-stage">
-          <div class="tablet-frame">
-            <div class="tablet-screen">
-              <div class="tablet-bar">
-                <span class="tablet-bar-brand">
-                  <img src="/assets/logo.png" alt="" width="22" height="22" />
-                  Kuddle Kids Home
-                </span>
-                <button type="button" class="zoom-pill" data-zoom data-caption="Kuddle Kids Dashboard — Big colorful cards, age filter pills, timer &amp; PIN Exit">
-                  Tap to Zoom
-                </button>
+        <div class="hero-mosaic" id="hero-mosaic" aria-label="Interactive Kuddle Kids preview tiles">
+          <!-- Row 1: Sunny Games Stat + Brand Emblem -->
+          <a href="#worlds" class="hm-tile hm-c4 hm-sun hm-tile-link">
+            <span class="hm-kicker">Play &middot; Zero Ads</span>
+            <span class="hm-arrow" aria-hidden="true">&#8599;</span>
+            <div class="hm-sun-row">
+              <div>
+                <div class="hm-big">29</div>
+                <div class="hm-label">Offline games</div>
               </div>
-              <img
-                class="frame-shot"
-                src="/assets/screenshots/dashboard.jpg?v=1.2.2"
-                alt="Kuddle Kids dashboard with colorful Play, Create, Watch, Learn, Read, Listen, Nature, and Space cards"
-                width="1600"
-                height="900"
-                data-zoom
-                data-caption="Kuddle Kids Dashboard — Big colorful cards, age filter pills, timer &amp; PIN Exit"
-              />
+              <div class="hm-sun-sub">Arcade, puzzles &amp; board classics</div>
+            </div>
+          </a>
+
+          <div class="hm-tile hm-c2 hm-brand">
+            <img src="/assets/logo.png" alt="Kuddle Kids emblem" width="62" height="62" />
+            <span class="hm-kicker" style="opacity:0.75;">v1.2.2</span>
+          </div>
+
+          <!-- Row 2: Live Playable Mini Rainbow Keys -->
+          <div class="hm-tile hm-c6 hm-piano">
+            <div class="hm-piano-head">
+              <span class="hm-kicker" style="opacity:0.75;">Try It &middot; Rainbow Keys</span>
+              <span class="hm-piano-note" id="mini-piano-note" aria-live="polite">Tap a bar or press A–K</span>
+            </div>
+            <div class="mini-keys" role="group" aria-label="Playable mini xylophone keys">
+              <button type="button" class="mini-key" data-note="C4" data-freq="261.63" data-key="a" style="--bar-c:#e94d3f;--bar-h:100%;">C</button>
+              <button type="button" class="mini-key" data-note="D4" data-freq="293.66" data-key="s" style="--bar-c:#f27d2e;--bar-h:93%;">D</button>
+              <button type="button" class="mini-key" data-note="E4" data-freq="329.63" data-key="d" style="--bar-c:#ffca2c;--bar-ink:#4f3400;--bar-h:87%;">E</button>
+              <button type="button" class="mini-key" data-note="F4" data-freq="349.23" data-key="f" style="--bar-c:#129968;--bar-h:81%;">F</button>
+              <button type="button" class="mini-key" data-note="G4" data-freq="392.00" data-key="g" style="--bar-c:#1790d4;--bar-h:75%;">G</button>
+              <button type="button" class="mini-key" data-note="A4" data-freq="440.00" data-key="h" style="--bar-c:#6043d6;--bar-h:69%;">A</button>
+              <button type="button" class="mini-key" data-note="B4" data-freq="493.88" data-key="j" style="--bar-c:#d63e8c;--bar-h:63%;">B</button>
+              <button type="button" class="mini-key" data-note="C5" data-freq="523.25" data-key="k" style="--bar-c:#e94d3f;--bar-h:57%;">C</button>
             </div>
           </div>
-        </div>
-      </div>
 
-      <!-- Scalloped Cloud Border -->
-      <svg class="wave-divider" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0,45 C120,10 240,10 360,45 C480,80 600,80 720,45 C840,10 960,10 1080,45 C1200,80 1320,80 1440,45 L1440,80 L0,80 Z" fill="#FFFDF7"/>
-      </svg>
-    </section>
+          <!-- Row 3: Lessons + Storybooks -->
+          <a href="#worlds" class="hm-tile hm-c3 hm-mint hm-tile-link">
+            <span class="hm-kicker">Learn</span>
+            <span class="hm-arrow" aria-hidden="true">&#8599;</span>
+            <div>
+              <div class="hm-big">14</div>
+              <div class="hm-label">Lessons</div>
+            </div>
+          </a>
 
-    <!-- Toybox Worlds (Illustrated Cards + Live Age Filter) -->
-    <section class="section section-cream" id="worlds">
-      <div class="container">
-        <div class="section-head">
-          <span class="sticker-badge">Inside Kuddle World</span>
-          <h2>Big colorful worlds for little hands</h2>
-          <p>Tap an age group to see what fits your child best — or click any card to preview it.</p>
-        </div>
+          <a href="#worlds" class="hm-tile hm-c3 hm-coral hm-tile-link">
+            <span class="hm-kicker">Read</span>
+            <span class="hm-arrow" aria-hidden="true">&#8599;</span>
+            <div>
+              <div class="hm-big">12</div>
+              <div class="hm-label">Storybooks</div>
+            </div>
+          </a>
 
-        <div class="age-filter-wrap">
-          <div class="age-filter-bar" role="group" aria-label="Filter worlds by age">
-            <button type="button" class="age-pill" data-age="all" aria-pressed="true">All Ages</button>
-            <button type="button" class="age-pill" data-age="3-6" aria-pressed="false">Ages 3–6</button>
-            <button type="button" class="age-pill" data-age="6-9" aria-pressed="false">Ages 6–9</button>
-            <button type="button" class="age-pill" data-age="9-12" aria-pressed="false">Ages 9–12</button>
+          <!-- Row 4: Languages + Blocked Shortcuts -->
+          <div class="hm-tile hm-c2 hm-iris">
+            <span class="hm-kicker">Offline</span>
+            <div>
+              <div class="hm-big">8</div>
+              <div class="hm-label">Languages</div>
+            </div>
           </div>
-        </div>
 
-        <div class="toybox-grid">
-          <!-- Play -->
-          <article class="toy-card" data-ages="3-6,6-9,9-12" data-tab-index="0">
-            <div class="toy-art art-play" aria-hidden="true">
-              <svg viewBox="0 0 260 150" fill="none">
-                <circle cx="42" cy="36" r="14" fill="#fff" fill-opacity="0.35"/>
-                <circle cx="218" cy="112" r="18" fill="#fff" fill-opacity="0.35"/>
-                <path d="M210 28l4 8 9 1-6 6 1 9-8-4-8 4 1-9-6-6 9-1z" fill="#FFE066"/>
-                <g transform="rotate(-10 130 78)">
-                  <rect x="66" y="46" width="128" height="64" rx="32" fill="#6366F1" stroke="#FFFFFF" stroke-width="4"/>
-                  <rect x="88" y="72" width="24" height="8" rx="4" fill="#FFE066"/>
-                  <rect x="96" y="64" width="8" height="24" rx="4" fill="#FFE066"/>
-                  <circle cx="152" cy="68" r="6" fill="#34D399"/>
-                  <circle cx="168" cy="78" r="6" fill="#FF5F6D"/>
-                  <circle cx="152" cy="88" r="6" fill="#FBBF24"/>
-                </g>
-              </svg>
+          <a href="#parents" class="hm-tile hm-c4 hm-lock hm-tile-link">
+            <div class="hm-lock-top">
+              <span class="hm-kicker" style="color:var(--ink-3);opacity:1;">Parent PIN Locked</span>
+              <span class="hm-arrow" style="position:static;" aria-hidden="true">&#8599;</span>
             </div>
-            <div class="toy-meta">
-              <h3 class="toy-title">Play</h3>
-              <span class="toy-tag warm">29 Games</span>
+            <div class="hm-keys" aria-label="Shortcuts blocked in Kids Mode">
+              <kbd>Alt+Tab</kbd>
+              <kbd>Win</kbd>
+              <kbd>Alt+F4</kbd>
+              <kbd>Cmd+Q</kbd>
             </div>
-            <p class="toy-desc">Memory cards, puzzles, mazes, bubble pop &amp; board classics.</p>
-          </article>
-
-          <!-- Create Studio -->
-          <article class="toy-card" data-ages="3-6,6-9,9-12" data-tab-index="1">
-            <div class="toy-art art-create" aria-hidden="true">
-              <svg viewBox="0 0 260 150" fill="none">
-                <circle cx="216" cy="40" r="16" fill="#F472B6" fill-opacity="0.35"/>
-                <path d="M105 130l18-88h14l18 88" stroke="#D97706" stroke-width="6" stroke-linecap="round"/>
-                <rect x="82" y="34" width="96" height="68" rx="10" fill="#FFFFFF" stroke="#F472B6" stroke-width="4"/>
-                <path d="M98 82a32 32 0 0 1 64 0" stroke="#FF5F6D" stroke-width="6" stroke-linecap="round"/>
-                <path d="M106 82a24 24 0 0 1 48 0" stroke="#FBBF24" stroke-width="6" stroke-linecap="round"/>
-                <path d="M114 82a16 16 0 0 1 32 0" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
-                <!-- Paint cup -->
-                <rect x="44" y="88" width="24" height="30" rx="6" fill="#EC4899"/>
-                <path d="M52 88l-5-22M60 88l4-24" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="toy-meta">
-              <h3 class="toy-title">Create Studio</h3>
-              <span class="toy-tag pink">Art &amp; Flipbook</span>
-            </div>
-            <p class="toy-desc">Brushes, stickers, coloring pages &amp; frame animation.</p>
-          </article>
-
-          <!-- Learn -->
-          <article class="toy-card" data-ages="3-6,6-9,9-12" data-tab-index="2">
-            <div class="toy-art art-learn" aria-hidden="true">
-              <svg viewBox="0 0 260 150" fill="none">
-                <circle cx="222" cy="30" r="14" fill="#FFE066"/>
-                <path d="M0 116 Q70 96 140 112 T260 108 L260 150 L0 150 Z" fill="#22C55E"/>
-                <!-- Friendly Lion -->
-                <circle cx="96" cy="76" r="32" fill="#F97316"/>
-                <circle cx="96" cy="76" r="22" fill="#FBBF24"/>
-                <circle cx="88" cy="72" r="3" fill="#451A03"/>
-                <circle cx="104" cy="72" r="3" fill="#451A03"/>
-                <path d="M91 81c3 3 7 3 10 0" stroke="#451A03" stroke-width="2.5" stroke-linecap="round"/>
-                <!-- ABC + 123 Blocks -->
-                <rect x="144" y="54" width="38" height="38" rx="9" fill="#3B82F6" stroke="#FFFFFF" stroke-width="3"/>
-                <text x="163" y="79" text-anchor="middle" fill="#FFFFFF" font-family="Fredoka, sans-serif" font-weight="700" font-size="18">A</text>
-                <rect x="188" y="42" width="38" height="38" rx="9" fill="#FF5F6D" stroke="#FFFFFF" stroke-width="3"/>
-                <text x="207" y="67" text-anchor="middle" fill="#FFFFFF" font-family="Fredoka, sans-serif" font-weight="700" font-size="16">123</text>
-              </svg>
-            </div>
-            <div class="toy-meta">
-              <h3 class="toy-title">Learn</h3>
-              <span class="toy-tag green">14 Lessons</span>
-            </div>
-            <p class="toy-desc">Math safari, phonics, typing, science &amp; block coding.</p>
-          </article>
-
-          <!-- Read -->
-          <article class="toy-card" data-ages="3-6,6-9" data-tab-index="0">
-            <div class="toy-art art-read" aria-hidden="true">
-              <svg viewBox="0 0 260 150" fill="none">
-                <path d="M130 22l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#FFD447"/>
-                <path d="M196 34a14 14 0 1 0 12 20 11 11 0 1 1-12-20z" fill="#FEF08A"/>
-                <!-- Open Book -->
-                <path d="M56 54c26-6 54 0 74 12v56c-20-10-48-14-74-8V54z" fill="#FFFFFF" stroke="#99F6E4" stroke-width="3"/>
-                <path d="M204 54c-26-6-54 0-74 12v56c20-10 48-14 74-8V54z" fill="#F0FDFA" stroke="#99F6E4" stroke-width="3"/>
-                <path d="M72 74h34M72 88h28M154 74h34M154 88h28" stroke="#2DD4BF" stroke-width="5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="toy-meta">
-              <h3 class="toy-title">Read</h3>
-              <span class="toy-tag">12 Stories</span>
-            </div>
-            <p class="toy-desc">Illustrated storybooks with cozy Read-To-Me narration.</p>
-          </article>
-
-          <!-- Listen -->
-          <article class="toy-card" data-ages="3-6,6-9,9-12" data-tab-index="4">
-            <div class="toy-art art-listen" aria-hidden="true">
-              <svg viewBox="0 0 260 150" fill="none">
-                <!-- Rainbow Xylophone Bars -->
-                <rect x="44" y="48" width="22" height="72" rx="8" fill="#FF5F6D" stroke="#fff" stroke-width="2.5"/>
-                <rect x="72" y="54" width="22" height="66" rx="8" fill="#FF9F43" stroke="#fff" stroke-width="2.5"/>
-                <rect x="100" y="60" width="22" height="60" rx="8" fill="#FFD447" stroke="#fff" stroke-width="2.5"/>
-                <rect x="128" y="64" width="22" height="56" rx="8" fill="#22C55E" stroke="#fff" stroke-width="2.5"/>
-                <rect x="156" y="70" width="22" height="50" rx="8" fill="#38BDF8" stroke="#fff" stroke-width="2.5"/>
-                <rect x="184" y="74" width="22" height="46" rx="8" fill="#8B5CF6" stroke="#fff" stroke-width="2.5"/>
-                <!-- Music Notes -->
-                <circle cx="82" cy="30" r="6" fill="#6366F1"/>
-                <path d="M88 30V14l18-4v16" stroke="#6366F1" stroke-width="3.5" stroke-linecap="round"/>
-                <circle cx="100" cy="26" r="6" fill="#6366F1"/>
-                <circle cx="194" cy="34" r="6" fill="#EC4899"/>
-                <path d="M200 34V16" stroke="#EC4899" stroke-width="3.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="toy-meta">
-              <h3 class="toy-title">Listen</h3>
-              <span class="toy-tag purp">9 Music Apps</span>
-            </div>
-            <p class="toy-desc">Rainbow piano, beat maker, nature mixer &amp; sound board.</p>
-          </article>
-
-          <!-- Kitchen -->
-          <article class="toy-card" data-ages="3-6,6-9" data-tab-index="3">
-            <div class="toy-art art-kitchen" aria-hidden="true">
-              <svg viewBox="0 0 260 150" fill="none">
-                <!-- Plate -->
-                <ellipse cx="130" cy="122" rx="68" ry="12" fill="#FFFFFF" fill-opacity="0.85"/>
-                <!-- Cake Base -->
-                <rect x="76" y="78" width="108" height="42" rx="14" fill="#F472B6" stroke="#FFFFFF" stroke-width="3"/>
-                <path d="M76 86c14 14 26 14 36 2s22-12 36 0 22 14 36-2v-8c0-8-6-12-14-12H90c-8 0-14 4-14 12v8z" fill="#FFFDF7"/>
-                <!-- Top Tier -->
-                <rect x="96" y="48" width="68" height="30" rx="10" fill="#FBBF24" stroke="#FFFFFF" stroke-width="3"/>
-                <!-- Cherry -->
-                <circle cx="130" cy="36" r="10" fill="#EF4444" stroke="#FFFFFF" stroke-width="2.5"/>
-                <path d="M130 26c4-8 10-10 14-8" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
-                <!-- Sprinkles -->
-                <circle cx="112" cy="64" r="3" fill="#38BDF8"/>
-                <circle cx="144" cy="62" r="3" fill="#EC4899"/>
-                <circle cx="128" cy="70" r="3" fill="#22C55E"/>
-              </svg>
-            </div>
-            <div class="toy-meta">
-              <h3 class="toy-title">Kitchen</h3>
-              <span class="toy-tag warm">Cake Factory</span>
-            </div>
-            <p class="toy-desc">Bake colorful layered cakes on a lively bakery conveyor.</p>
-          </article>
-
-          <!-- Space & Nature -->
-          <article class="toy-card" data-ages="6-9,9-12" data-tab-index="2">
-            <div class="toy-art art-space" aria-hidden="true">
-              <svg viewBox="0 0 260 150" fill="none">
-                <circle cx="44" cy="32" r="3" fill="#FFFFFF"/>
-                <circle cx="212" cy="36" r="4" fill="#FFE066"/>
-                <circle cx="196" cy="112" r="2.5" fill="#FFFFFF"/>
-                <circle cx="62" cy="114" r="3" fill="#93C5FD"/>
-                <!-- Ringed Planet -->
-                <circle cx="178" cy="76" r="26" fill="#FBBF24"/>
-                <ellipse cx="178" cy="76" rx="44" ry="12" transform="rotate(-18 178 76)" stroke="#7DD3FC" stroke-width="5"/>
-                <!-- Cute Rocket -->
-                <g transform="rotate(28 90 76)">
-                  <path d="M90 36c16 14 20 34 16 54H74c-4-20 0-40 16-54z" fill="#FFFFFF" stroke="#38BDF8" stroke-width="3"/>
-                  <path d="M74 74l-14 16h16zM106 74l14 16h-16z" fill="#FF5F6D"/>
-                  <circle cx="90" cy="62" r="9" fill="#38BDF8"/>
-                  <path d="M82 92l8 18 8-18z" fill="#F59E0B"/>
-                </g>
-              </svg>
-            </div>
-            <div class="toy-meta">
-              <h3 class="toy-title">Space &amp; Nature</h3>
-              <span class="toy-tag purp">6 Explorers</span>
-            </div>
-            <p class="toy-desc">Solar system, constellations, animals &amp; tiny gardens.</p>
-          </article>
-
-          <!-- Watch & Explore -->
-          <article class="toy-card" data-ages="3-6,6-9,9-12" data-tab-index="5">
-            <div class="toy-art art-watch" aria-hidden="true">
-              <svg viewBox="0 0 260 150" fill="none">
-                <circle cx="48" cy="40" r="10" fill="#FFFFFF" fill-opacity="0.6"/>
-                <circle cx="216" cy="46" r="12" fill="#FFFFFF" fill-opacity="0.6"/>
-                <!-- TV Screen -->
-                <rect x="76" y="38" width="108" height="76" rx="18" fill="#0284C7" stroke="#FFFFFF" stroke-width="4"/>
-                <rect x="88" y="48" width="84" height="56" rx="11" fill="#38BDF8"/>
-                <circle cx="130" cy="76" r="18" fill="#FF5F6D" stroke="#FFFFFF" stroke-width="3"/>
-                <polygon points="125,68 140,76 125,84" fill="#FFFFFF"/>
-                <!-- Antennas -->
-                <path d="M112 38l-14-16M148 38l14-16" stroke="#0284C7" stroke-width="4" stroke-linecap="round"/>
-                <!-- Green Safe Check -->
-                <circle cx="184" cy="108" r="16" fill="#22C55E" stroke="#FFFFFF" stroke-width="3"/>
-                <path d="M177 108l5 5 9-9" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <div class="toy-meta">
-              <h3 class="toy-title">Watch &amp; Explore</h3>
-              <span class="toy-tag">Approved Sites</span>
-            </div>
-            <p class="toy-desc">YouTube Kids, PBS KIDS, Scratch &amp; sites you choose.</p>
-          </article>
-        </div>
-
-        <!-- Extra Mini Worlds -->
-        <div class="bonus-worlds" aria-label="More included worlds">
-          <span class="world-badge">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FEF3C7"/><path d="M9 12a3 3 0 1 1 6 0c0 2-2 2.5-2 4h-2c0-2 2-2.5 2-4" stroke="#D97706" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="18" r="1.2" fill="#D97706"/></svg>
-            Brain Puzzles
-          </span>
-          <span class="world-badge">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FCE7F3"/><path d="M12 5l1.8 4.2L18 11l-4.2 1.8L12 17l-1.8-4.2L6 11l4.2-1.8z" fill="#EC4899"/></svg>
-            Imagine
-          </span>
-          <span class="world-badge">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#DCFCE7"/><path d="M8 14l4-6 4 6H8z" fill="#22C55E"/></svg>
-            Move &amp; Play
-          </span>
-          <span class="world-badge">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#E0F2FE"/><circle cx="12" cy="12" r="5" stroke="#0284C7" stroke-width="2"/><path d="M12 9v3l2 1.5" stroke="#0284C7" stroke-width="2" stroke-linecap="round"/></svg>
-            Life Skills
-          </span>
-          <span class="world-badge">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#EDE9FE"/><path d="M7 10h10v6a2 2 0 0 1-2 2h-3l-3 2v-2H9a2 2 0 0 1-2-2v-6z" fill="#8B5CF6"/></svg>
-            Speak &amp; Rhymes
-          </span>
-          <span class="world-badge">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFE4E6"/><rect x="6" y="10" width="12" height="5" rx="2" fill="#FF5F6D"/><circle cx="9" cy="16" r="2" fill="#1E2942"/><circle cx="15" cy="16" r="2" fill="#1E2942"/></svg>
-            Wheels &amp; Trains
-          </span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- App Preview Gallery -->
-    <section class="section section-sky" id="preview">
+    <!-- Asymmetric Bento Grid (#worlds) -->
+    <section class="band band-white" id="worlds">
       <div class="container">
-        <div class="section-head">
-          <span class="sticker-badge">Real App Tour</span>
-          <h2>Peek inside Kuddle Kids</h2>
-          <p>Tap any button to switch screens. Click the picture to view full size.</p>
+        <div class="band-head" data-reveal>
+          <div>
+            <span class="kicker mint">01 / Worlds</span>
+            <h2>Eight worlds. Zero ads.</h2>
+          </div>
+          <p>Filter by age or tap any screen to zoom.</p>
         </div>
 
-        <div class="showcase-tabs" role="tablist" aria-label="Kuddle Kids screens">
-          <button class="showcase-tab" role="tab" aria-selected="true"
-            data-src="/assets/screenshots/play.jpg?v=1.2.2"
-            data-title="Play — 29 Offline Games"
-            data-desc="Play counts, best scores, and age badges help kids pick a favorite.">
-            <span class="tab-dot" style="background:#FF7B54;"></span>Games
-          </button>
-          <button class="showcase-tab" role="tab" aria-selected="false"
-            data-src="/assets/screenshots/create.jpg"
-            data-title="Create Studio — Coloring &amp; Drawing"
-            data-desc="Draw, fill coloring pages, animate flipbooks, and save to My Gallery.">
-            <span class="tab-dot" style="background:#EC4899;"></span>Create Studio
-          </button>
-          <button class="showcase-tab" role="tab" aria-selected="false"
-            data-src="/assets/screenshots/learn.jpg?v=1.2.2"
-            data-title="Learn — Math, Words &amp; Coding"
-            data-desc="Interactive lessons across ages 3–6, 6–9, and 9–12 — all offline.">
-            <span class="tab-dot" style="background:#22C55E;"></span>Learn
-          </button>
-          <button class="showcase-tab" role="tab" aria-selected="false"
-            data-src="/assets/screenshots/pocket-buddy.jpg?v=1.2.2"
-            data-title="Play — Pocket Buddy Virtual Pet"
-            data-desc="Care for adorable pets, feed, bathe, play, and switch cozy weather scenes.">
-            <span class="tab-dot" style="background:#F59E0B;"></span>Pocket Buddy
-          </button>
-          <button class="showcase-tab" role="tab" aria-selected="false"
-            data-src="/assets/screenshots/piano.jpg?v=1.2.2"
-            data-title="Listen — Rainbow Xylophone &amp; Piano"
-            data-desc="Guided play-along songs with colorful keys and keyboard support.">
-            <span class="tab-dot" style="background:#8B5CF6;"></span>Rainbow Piano
-          </button>
-          <button class="showcase-tab" role="tab" aria-selected="false"
-            data-src="/assets/screenshots/watch.jpg"
-            data-title="Watch — Approved Websites Only"
-            data-desc="One-tap approved pills — no address bar, no popups, no downloads.">
-            <span class="tab-dot" style="background:#1EA7F2;"></span>Kids Browser
-          </button>
-          <button class="showcase-tab" role="tab" aria-selected="false"
-            data-src="/assets/screenshots/solar-system.jpg?v=1.2.2"
-            data-title="Space — Solar System Explorer"
-            data-desc="Tap orbiting planets, compare sizes, hear facts, and take a space quiz.">
-            <span class="tab-dot" style="background:#0EA5E9;"></span>Solar System
-          </button>
-          <button class="showcase-tab" role="tab" aria-selected="false"
-            data-src="/assets/screenshots/pin-exit.jpg?v=1.2.2"
-            data-title="Parent PIN Lock"
-            data-desc="Only your secret PIN unlocks Settings, extra time, or your desktop.">
-            <span class="tab-dot" style="background:#EF4444;"></span>PIN Lock
-          </button>
+        <div class="worlds-toolbar">
+          <div class="age-filter" role="group" aria-label="Filter worlds by age">
+            <button type="button" class="age-btn" data-age="all" aria-pressed="true">All Ages</button>
+            <button type="button" class="age-btn" data-age="3-6" aria-pressed="false">Ages 3–6</button>
+            <button type="button" class="age-btn" data-age="6-9" aria-pressed="false">Ages 6–9</button>
+            <button type="button" class="age-btn" data-age="9-12" aria-pressed="false">Ages 9–12</button>
+          </div>
+          <span class="toolbar-note">Click any world with a screen to zoom</span>
         </div>
 
-        <div class="showcase-viewer">
-          <div class="tablet-frame">
-            <div class="tablet-screen">
-              <div class="tablet-bar">
-                <span class="tablet-bar-brand">
-                  <img src="/assets/logo.png" alt="" width="22" height="22" />
-                  <span id="showcase-bar-label">Play — 29 Offline Games</span>
-                </span>
-                <button type="button" class="zoom-pill" id="showcase-zoom" data-zoom data-caption="Play — 29 Offline Games">
-                  Zoom Fullscreen
-                </button>
+        <div class="bento">
+          <!-- Focal Hero Cell 1: Play (2x2) -->
+          <article class="bento-cell span-2x2 cell-play" data-ages="3-6,6-9,9-12" data-reveal data-zoom data-src="/assets/screenshots/play.jpg?v=1.2.2" data-caption="Play — 29 offline games including Memory Match, Sliding Puzzle, Archery, Maze Runner, and Ludo Kingdom.">
+            <div>
+              <div class="cell-top">
+                <span class="cell-index">01 · Play</span>
+                <span class="cell-age">All Ages</span>
               </div>
-              <img
-                id="showcase-img"
-                class="frame-shot"
-                src="/assets/screenshots/play.jpg?v=1.2.2"
-                alt="Play — 29 Offline Games"
-                width="1600"
-                height="900"
-                data-zoom
-                data-caption="Play — 29 Offline Games — Play counts, best scores, and age badges help kids pick a favorite."
-              />
-              <div class="showcase-caption">
-                <div>
-                  <h3 id="showcase-title">Play — 29 Offline Games</h3>
-                  <p id="showcase-desc">Play counts, best scores, and age badges help kids pick a favorite.</p>
+              <div class="bento-stat" style="color:var(--coral-deep);">29</div>
+              <div class="bento-copy">
+                <h3>Offline games</h3>
+                <p>Puzzles, mazes, archery, Snake &amp; Ludo.</p>
+              </div>
+            </div>
+            <div class="bento-media" data-unmask>
+              <img src="/assets/screenshots/play.jpg?v=1.2.2" alt="Kuddle Kids Play screen displaying colorful game cards with age tags and best scores" width="1600" height="900" loading="lazy" />
+            </div>
+          </article>
+
+          <!-- Horizontal Split: Create Studio (2x1) -->
+          <article class="bento-cell span-2x1 cell-create" data-ages="3-6,6-9,9-12" data-reveal data-zoom data-src="/assets/screenshots/create.jpg" data-caption="Create Studio — Coloring pages, brushes, stickers, flipbook animation, and local My Gallery.">
+            <div class="bento-split">
+              <div>
+                <div class="cell-top" style="margin-bottom:14px;">
+                  <span class="cell-index">02 · Create</span>
+                  <span class="cell-age">All Ages</span>
+                </div>
+                <div class="bento-copy">
+                  <h3>Create Studio</h3>
+                  <p>Draw, color, stamp &amp; animate flipbooks.</p>
                 </div>
               </div>
+              <div class="bento-media">
+                <img src="/assets/screenshots/create.jpg" alt="Create Studio coloring book showing Happy Lion artwork, tools, and color palette" width="1600" height="900" loading="lazy" />
+              </div>
+            </div>
+          </article>
+
+          <!-- Compact Metric: Learn (1x1) -->
+          <article class="bento-cell span-1x1 cell-learn" data-ages="3-6,6-9,9-12" data-reveal data-zoom data-src="/assets/screenshots/learn.jpg?v=1.2.2" data-caption="Learn — 14 offline lessons covering Math Safari, Phonics, Typing, Science Explorer, and Block Coder.">
+            <div class="cell-top">
+              <span class="cell-index">03 · Learn</span>
+              <span class="cell-age">3–12</span>
+            </div>
+            <div>
+              <div class="bento-stat" style="color:var(--mint-deep);">14</div>
+              <div class="bento-copy">
+                <h3>Lessons</h3>
+                <p>Math, phonics, typing &amp; coding.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Compact Metric: Read (1x1) -->
+          <article class="bento-cell span-1x1 cell-read" data-ages="3-6,6-9" data-reveal>
+            <div class="cell-top">
+              <span class="cell-index">04 · Read</span>
+              <span class="cell-age">3–9</span>
+            </div>
+            <div>
+              <div class="bento-stat">12</div>
+              <div class="bento-copy">
+                <h3>Storybooks</h3>
+                <p>Illustrated Read-To-Me tales.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Full-Bleed Image Cell: Rainbow Piano (1x1) -->
+          <article class="bento-cell span-1x1 cell-piano" data-ages="3-6,6-9,9-12" data-reveal data-zoom data-src="/assets/screenshots/piano.jpg?v=1.2.2" data-caption="Rainbow Piano & Xylophone — Guided play-along songs with full keyboard support.">
+            <img class="piano-bg" src="/assets/screenshots/piano.jpg?v=1.2.2" alt="Rainbow Xylophone & Piano with guided Happy Birthday notes" width="1600" height="900" loading="lazy" />
+            <div class="piano-scrim">
+              <div class="cell-top">
+                <span class="cell-index">05 · Piano</span>
+                <span class="cell-age" style="background:rgba(21,27,40,0.09);color:var(--ink);">A–L Keys</span>
+              </div>
+              <div class="bento-copy">
+                <h3>Rainbow Piano</h3>
+                <p>Guided songs on A–L keys.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Compact Metric: Listen (1x1) -->
+          <article class="bento-cell span-1x1 cell-listen" data-ages="3-6,6-9,9-12" data-reveal data-zoom data-src="/assets/screenshots/listen.jpg?v=1.2.2" data-caption="Listen — 9 music and sound apps including Beat Maker, Woodland Music Box, and Dreamy Nature Mixer.">
+            <div class="cell-top">
+              <span class="cell-index">06 · Listen</span>
+              <span class="cell-age">All Ages</span>
+            </div>
+            <div>
+              <div class="bento-stat">9</div>
+              <div class="bento-copy">
+                <h3>Music apps</h3>
+                <p>Beats, sounds &amp; nature mixer.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Diagonal Dark Focal Cell 2: Space & Solar System (2x2) -->
+          <article class="bento-cell span-2x2 cell-space" data-ages="6-9,9-12" data-reveal data-zoom data-src="/assets/screenshots/solar-system.jpg?v=1.2.2" data-caption="Solar System Explorer — Tap orbiting planets, compare sizes against Earth, listen to facts, and take the quiz.">
+            <div>
+              <div class="cell-top">
+                <span class="cell-index">07 · Space &amp; Nature</span>
+                <span class="cell-age">6 Explorers</span>
+              </div>
+              <div class="bento-copy" style="margin-top:14px;">
+                <h3>Space &amp; Nature</h3>
+                <p>Orbiting planets, quick facts &amp; space quiz.</p>
+              </div>
+            </div>
+            <div class="bento-media" data-unmask>
+              <img src="/assets/screenshots/solar-system.jpg?v=1.2.2" alt="Solar System Explorer showing orbiting planets around the sun and Earth fact sheet" width="1600" height="900" loading="lazy" />
+            </div>
+          </article>
+
+          <!-- Horizontal Split: Watch & Explore (2x1) -->
+          <article class="bento-cell span-2x1 cell-watch" data-ages="3-6,6-9,9-12" data-reveal data-zoom data-src="/assets/screenshots/watch.jpg" data-caption="Watch & Explore — Parent-approved websites only: YouTube Kids, PBS KIDS, Nat Geo Kids, Scratch, and Starfall.">
+            <div class="bento-split">
+              <div>
+                <div class="cell-top" style="margin-bottom:14px;">
+                  <span class="cell-index">08 · Watch</span>
+                  <span class="cell-age">Allowlist</span>
+                </div>
+                <div class="bento-copy">
+                  <h3>Kids Browser</h3>
+                  <p>Approved sites only. No address bar.</p>
+                </div>
+              </div>
+              <div class="bento-media">
+                <img src="/assets/screenshots/watch.jpg" alt="Kuddle Kids Watch screen displaying YouTube Kids inside approved site pills with no address bar" width="1600" height="900" loading="lazy" />
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="also-included" aria-label="Additional mini worlds inside Kuddle">
+          <span class="also-label">Also inside</span>
+          <span class="also-item" style="--dot-color:var(--sun);">Kitchen Cake Factory</span>
+          <span class="also-item" style="--dot-color:var(--coral);">Brain Puzzles</span>
+          <span class="also-item" style="--dot-color:var(--berry);">Imagine</span>
+          <span class="also-item" style="--dot-color:var(--mint);">Move &amp; Play</span>
+          <span class="also-item" style="--dot-color:var(--sky);">Life Skills</span>
+          <span class="also-item" style="--dot-color:var(--iris);">Speak &amp; Rhymes</span>
+          <span class="also-item" style="--dot-color:var(--coral);">Wheels &amp; Trains</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Scrollytelling App Tour (#tour) — Warm Light Editorial Band -->
+    <section class="band band-warm" id="tour">
+      <div class="container">
+        <div class="band-head" data-reveal>
+          <div>
+            <span class="kicker iris">02 / App Tour</span>
+            <h2>See inside Kuddle.</h2>
+          </div>
+          <p>Scroll through five real screens.</p>
+        </div>
+
+        <div class="tour-layout">
+          <div class="tour-chapters" role="list">
+            <article class="tour-step is-active" role="listitem" data-tour-index="0" style="--step-accent:#9a6b00;">
+              <span class="tour-step-index">01 / Home Launcher</span>
+              <h3>Zero clutter</h3>
+              <p>Big tiles, age filters, timer &amp; PIN Exit.</p>
+              <div class="tour-mobile-media" data-zoom data-src="/assets/screenshots/dashboard.jpg?v=1.2.2" data-caption="Home Launcher — Big tiles, age filter bar, timer, and PIN Exit.">
+                <img src="/assets/screenshots/dashboard.jpg?v=1.2.2" alt="Kuddle Kids Home Launcher" width="1600" height="900" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="tour-step" role="listitem" data-tour-index="1" style="--step-accent:var(--coral-deep);">
+              <span class="tour-step-index">02 / Pocket Buddy</span>
+              <h3>Offline virtual pet</h3>
+              <p>Feed, play, and hear local voice echoes.</p>
+              <div class="tour-mobile-media" data-zoom data-src="/assets/screenshots/pocket-buddy.jpg?v=1.2.2" data-caption="Pocket Buddy — Care for pets, change weather scenes, and play offline voice repeat.">
+                <img src="/assets/screenshots/pocket-buddy.jpg?v=1.2.2" alt="Pocket Buddy virtual pet room" width="1600" height="900" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="tour-step" role="listitem" data-tour-index="2" style="--step-accent:var(--mint-deep);">
+              <span class="tour-step-index">03 / Rainbow Piano</span>
+              <h3>Play-along keys</h3>
+              <p>Xylophone, piano &amp; bells with guided notes.</p>
+              <div class="tour-mobile-media" data-zoom data-src="/assets/screenshots/piano.jpg?v=1.2.2" data-caption="Rainbow Piano — Play-along notes mapped to keys A–L and Q–Y.">
+                <img src="/assets/screenshots/piano.jpg?v=1.2.2" alt="Rainbow Xylophone and Piano" width="1600" height="900" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="tour-step" role="listitem" data-tour-index="3" style="--step-accent:var(--sky-deep);">
+              <span class="tour-step-index">04 / Kids Browser</span>
+              <h3>Safe sites only</h3>
+              <p>No address bar, popups, or downloads.</p>
+              <div class="tour-mobile-media" data-zoom data-src="/assets/screenshots/watch.jpg" data-caption="Kids Browser — Approved websites only with no address bar.">
+                <img src="/assets/screenshots/watch.jpg" alt="Kids Browser showing YouTube Kids" width="1600" height="900" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="tour-step" role="listitem" data-tour-index="4" style="--step-accent:var(--iris-deep);">
+              <span class="tour-step-index">05 / Parent PIN Exit</span>
+              <h3>PIN-locked exit</h3>
+              <p>Only your PIN unlocks the desktop.</p>
+              <div class="tour-mobile-media" data-zoom data-src="/assets/screenshots/pin-exit.jpg?v=1.2.2" data-caption="Parent PIN Exit — Unlocks your desktop cleanly when playtime wraps up.">
+                <img src="/assets/screenshots/pin-exit.jpg?v=1.2.2" alt="Exit Kids Mode PIN prompt" width="1600" height="900" loading="lazy" />
+              </div>
+            </article>
+          </div>
+
+          <div class="tour-stage-col">
+            <div class="tour-stage-frame">
+              <div class="tour-stage-bar">
+                <span id="tour-stage-label">01 / Home Launcher</span>
+                <button type="button" class="zoom-trigger" id="tour-zoom-btn" data-zoom data-src="/assets/screenshots/dashboard.jpg?v=1.2.2" data-caption="Home Launcher — Big tiles, age filter bar, timer, and PIN Exit.">
+                  Inspect Fullscreen &#8599;
+                </button>
+              </div>
+              <div class="tour-stage-viewport">
+                <img class="tour-stage-img is-active" data-tour-img="0" src="/assets/screenshots/dashboard.jpg?v=1.2.2" alt="Kuddle Kids Home Launcher" width="1600" height="900" data-zoom data-src="/assets/screenshots/dashboard.jpg?v=1.2.2" data-caption="Home Launcher — Big tiles, age filter bar, timer, and PIN Exit." />
+                <img class="tour-stage-img" data-tour-img="1" src="/assets/screenshots/pocket-buddy.jpg?v=1.2.2" alt="Pocket Buddy virtual pet room" width="1600" height="900" data-zoom data-src="/assets/screenshots/pocket-buddy.jpg?v=1.2.2" data-caption="Pocket Buddy — Care for pets, change weather scenes, and play offline voice repeat." />
+                <img class="tour-stage-img" data-tour-img="2" src="/assets/screenshots/piano.jpg?v=1.2.2" alt="Rainbow Xylophone and Piano" width="1600" height="900" data-zoom data-src="/assets/screenshots/piano.jpg?v=1.2.2" data-caption="Rainbow Piano — Play-along notes mapped to keys A–L and Q–Y." />
+                <img class="tour-stage-img" data-tour-img="3" src="/assets/screenshots/watch.jpg" alt="Kids Browser showing YouTube Kids" width="1600" height="900" data-zoom data-src="/assets/screenshots/watch.jpg" data-caption="Kids Browser — Approved websites only with no address bar." />
+                <img class="tour-stage-img" data-tour-img="4" src="/assets/screenshots/pin-exit.jpg?v=1.2.2" alt="Exit Kids Mode PIN prompt" width="1600" height="900" data-zoom data-src="/assets/screenshots/pin-exit.jpg?v=1.2.2" data-caption="Parent PIN Exit — Unlocks your desktop cleanly when playtime wraps up." />
+              </div>
+              <div class="tour-quick-bar" role="tablist" aria-label="Jump to app screen">
+                <button type="button" class="tour-dot-btn" role="tab" aria-selected="true" data-tour-btn="0">01 Home</button>
+                <button type="button" class="tour-dot-btn" role="tab" aria-selected="false" data-tour-btn="1">02 Pet</button>
+                <button type="button" class="tour-dot-btn" role="tab" aria-selected="false" data-tour-btn="2">03 Piano</button>
+                <button type="button" class="tour-dot-btn" role="tab" aria-selected="false" data-tour-btn="3">04 Browser</button>
+                <button type="button" class="tour-dot-btn" role="tab" aria-selected="false" data-tour-btn="4">05 PIN</button>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3-Step Storybook -->
-    <section class="section section-butter" id="how">
+    <!-- 3-Step Hairline Setup Ledger (#how) -->
+    <section class="band band-paper" id="how">
       <div class="container">
-        <div class="section-head">
-          <span class="sticker-badge warm">Easy Setup</span>
-          <h2>Ready for playtime in 3 tiny steps</h2>
+        <div class="band-head" data-reveal>
+          <div>
+            <span class="kicker sky">03 / How It Works</span>
+            <h2>Ready in two minutes.</h2>
+          </div>
+          <p>No accounts. Everything runs locally.</p>
         </div>
 
-        <div class="storybook-grid">
-          <article class="story-panel">
-            <div class="story-art" style="background:linear-gradient(135deg,#FFE6E6,#FFF2D6);" aria-hidden="true">
-              <svg viewBox="0 0 280 160" fill="none">
-                <!-- Cute Padlock + Hourglass -->
-                <rect x="74" y="64" width="66" height="56" rx="14" fill="#FF5F6D" stroke="#fff" stroke-width="3"/>
-                <path d="M88 64V50a19 19 0 0 1 38 0v14" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
-                <circle cx="107" cy="90" r="8" fill="#FFF7DF"/>
-                <rect x="104" y="92" width="6" height="14" rx="3" fill="#FFF7DF"/>
-                <!-- Clock -->
-                <circle cx="186" cy="86" r="32" fill="#FFFFFF" stroke="#38BDF8" stroke-width="5"/>
-                <path d="M186 68v18l12 8" stroke="#1E2A44" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-                <circle cx="186" cy="86" r="4" fill="#FF5F6D"/>
-              </svg>
-            </div>
-            <span class="story-step-badge">Step 1</span>
-            <h3>Set PIN &amp; Timer</h3>
-            <p>Create your parent PIN, choose websites, and pick a time limit.</p>
+        <div class="steps-ledger" data-reveal>
+          <article class="step-col" style="--step-color:var(--coral-deep);">
+            <span class="step-num">STEP 01</span>
+            <h3>Set PIN &amp; timer</h3>
+            <p>Pick your PIN, timer &amp; safe sites.</p>
           </article>
-
-          <article class="story-panel">
-            <div class="story-art" style="background:linear-gradient(135deg,#DCF4FF,#E7FAEE);" aria-hidden="true">
-              <svg viewBox="0 0 280 160" fill="none">
-                <!-- Smiling Star + Paintbrush -->
-                <path d="M126 24l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4z" fill="#FFD447" stroke="#F59E0B" stroke-width="3"/>
-                <circle cx="118" cy="64" r="3" fill="#513200"/>
-                <circle cx="134" cy="64" r="3" fill="#513200"/>
-                <path d="M120 73c3 4 9 4 12 0" stroke="#513200" stroke-width="2.5" stroke-linecap="round"/>
-                <circle cx="72" cy="110" r="14" fill="#EC4899" stroke="#fff" stroke-width="3"/>
-                <circle cx="188" cy="108" r="16" fill="#38BDF8" stroke="#fff" stroke-width="3"/>
-                <circle cx="204" cy="48" r="9" fill="#34D399"/>
-              </svg>
-            </div>
-            <span class="story-step-badge">Step 2</span>
-            <h3>Kids Explore Happily</h3>
-            <p>Fullscreen playground with games, art, stories &amp; music — zero ads.</p>
+          <article class="step-col" style="--step-color:var(--mint-deep);">
+            <span class="step-num">STEP 02</span>
+            <h3>Start Kids Mode</h3>
+            <p>Fullscreen play with taskbar hidden.</p>
           </article>
-
-          <article class="story-panel">
-            <div class="story-art" style="background:linear-gradient(135deg,#E2FAEE,#E8F4FF);" aria-hidden="true">
-              <svg viewBox="0 0 280 160" fill="none">
-                <!-- Happy Desktop Monitor + Key -->
-                <rect x="78" y="34" width="112" height="76" rx="14" fill="#FFFFFF" stroke="#22C55E" stroke-width="4"/>
-                <rect x="88" y="44" width="92" height="54" rx="8" fill="#B9E8FF"/>
-                <path d="M88 86 Q116 74 140 84 T180 82 L180 98 L88 98 Z" fill="#4ADE80"/>
-                <rect x="118" y="110" width="32" height="12" rx="4" fill="#22C55E"/>
-                <rect x="102" y="122" width="64" height="8" rx="4" fill="#16A34A"/>
-                <!-- Golden Key -->
-                <circle cx="202" cy="94" r="16" fill="#FFD447" stroke="#D97706" stroke-width="3"/>
-                <circle cx="202" cy="94" r="5" fill="#FFF7DF"/>
-                <path d="M186 94h-22v10h8v-5h6" stroke="#D97706" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <span class="story-step-badge">Step 3</span>
-            <h3>PIN Unlocks Your Desktop</h3>
-            <p>Enter your PIN when time is up. Your desktop &amp; files stay untouched.</p>
+          <article class="step-col" style="--step-color:var(--iris-deep);">
+            <span class="step-num">STEP 03</span>
+            <h3>Unlock intact</h3>
+            <p>Enter PIN. Your desktop stays untouched.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Parent Peace of Mind (Visual, Warm, Uncluttered) -->
-    <section class="section section-mint" id="parents">
+    <!-- Parent Peace of Mind Asymmetric Split (#parents) -->
+    <section class="band band-white" id="parents">
       <div class="container">
-        <div class="section-head">
-          <span class="sticker-badge mint">Parent Peace of Mind</span>
-          <h2>Safe for kids, calm for parents</h2>
-          <p>Built to keep little explorers inside Kuddle and your personal computer out of reach.</p>
-        </div>
-
-        <div class="trust-grid">
-          <article class="trust-card">
-            <div class="trust-illu" aria-hidden="true">
-              <svg viewBox="0 0 110 110" fill="none">
-                <path d="M55 12L20 26v26c0 24 15 41 35 46 20-5 35-22 35-46V26L55 12z" fill="#38BDF8" stroke="#0284C7" stroke-width="3"/>
-                <rect x="41" y="48" width="28" height="24" rx="7" fill="#FFFFFF"/>
-                <path d="M47 48v-7a8 8 0 0 1 16 0v7" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-                <circle cx="55" cy="59" r="3.5" fill="#0284C7"/>
-              </svg>
-            </div>
-            <h3>PIN-Locked Exit</h3>
-            <p>Blocks Alt+Tab, Win &amp; Alt+F4 (or Cmd+Tab &amp; Cmd+Q on macOS) until your parent PIN is entered.</p>
-          </article>
-
-          <article class="trust-card">
-            <div class="trust-illu" aria-hidden="true">
-              <svg viewBox="0 0 110 110" fill="none">
-                <circle cx="55" cy="55" r="38" fill="#6EE7B7" stroke="#059669" stroke-width="3"/>
-                <ellipse cx="55" cy="55" rx="18" ry="38" stroke="#FFFFFF" stroke-width="3"/>
-                <path d="M18 55h74M24 38h62M24 72h62" stroke="#FFFFFF" stroke-width="3"/>
-                <circle cx="82" cy="80" r="15" fill="#22C55E" stroke="#FFFFFF" stroke-width="3"/>
-                <path d="M76 80l4 4 8-8" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3>Approved Sites Only</h3>
-            <p>No open address bar. Only safe HTTPS sites you enable.</p>
-          </article>
-
-          <article class="trust-card">
-            <div class="trust-illu" aria-hidden="true">
-              <svg viewBox="0 0 110 110" fill="none">
-                <circle cx="55" cy="55" r="36" fill="#FDE68A" stroke="#F59E0B" stroke-width="3"/>
-                <path d="M55 31v24l16 10" stroke="#92400E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-                <circle cx="55" cy="55" r="5" fill="#FF5F6D"/>
-              </svg>
-            </div>
-            <h3>Friendly Timers</h3>
-            <p>Session &amp; daily limits with gentle 5-min &amp; 1-min reminders.</p>
-          </article>
-
-          <article class="trust-card">
-            <div class="trust-illu" aria-hidden="true">
-              <svg viewBox="0 0 110 110" fill="none">
-                <path d="M36 68a16 16 0 0 1 2-32 20 20 0 0 1 38 6 14 14 0 0 1-2 26H36z" fill="#E0F2FE" stroke="#38BDF8" stroke-width="3"/>
-                <circle cx="55" cy="76" r="16" fill="#FF5F6D" stroke="#FFFFFF" stroke-width="3"/>
-                <path d="M49 76h12M55 70v12" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" transform="rotate(45 55 76)"/>
-              </svg>
-            </div>
-            <h3>100% Local &amp; Private</h3>
-            <p>No accounts, no cloud sync, no ads. Everything stays on your device.</p>
-          </article>
-        </div>
-
-        <div class="parent-strip">
-          <div class="lang-badges" aria-label="8 offline interface languages">
-            <strong style="font-family:var(--font-display);margin-right:4px;">8 Offline Languages:</strong>
-            <span class="lang-pill">English</span>
-            <span class="lang-pill">Hindi</span>
-            <span class="lang-pill">Espa&ntilde;ol</span>
-            <span class="lang-pill">Fran&ccedil;ais</span>
-            <span class="lang-pill">Deutsch</span>
-            <span class="lang-pill">Portugu&ecirc;s</span>
-            <span class="lang-pill">&#31616;&#20307;&#20013;&#25991;</span>
-            <span class="lang-pill">&#26085;&#26412;&#35486;</span>
+        <div class="band-head" data-reveal>
+          <div>
+            <span class="kicker iris">04 / Parents</span>
+            <h2>Safe for kids. Calm for you.</h2>
           </div>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a href="/privacy" class="btn btn-secondary btn-sm">Privacy Policy</a>
+          <p>Your personal files stay out of reach.</p>
+        </div>
+
+        <div class="safety-grid">
+          <article class="safety-hero-card" data-reveal>
+            <div>
+              <span class="kicker" style="margin-bottom:12px;">Escape Resistance</span>
+              <h3>Shortcuts stay locked.</h3>
+              <p>Blocked until your Parent PIN unlocks the desktop.</p>
+              <div class="safety-keys" aria-label="Blocked shortcuts during Kids Mode">
+                <kbd>Alt + Tab</kbd>
+                <kbd>Win</kbd>
+                <kbd>Alt + F4</kbd>
+                <kbd>Cmd + Tab</kbd>
+                <kbd>Cmd + Q</kbd>
+              </div>
+            </div>
+            <div class="safety-media" data-zoom data-src="/assets/screenshots/pin-exit.jpg?v=1.2.2" data-caption="Exit Kids Mode requires your PBKDF2-SHA256 hashed Parent PIN before restoring the desktop.">
+              <img src="/assets/screenshots/pin-exit.jpg?v=1.2.2" alt="Kuddle Kids Parent PIN exit dialog hovering over the dashboard" width="1600" height="900" loading="lazy" />
+            </div>
+          </article>
+
+          <div class="safety-stack">
+            <article class="safety-mini accent-mint" data-reveal>
+              <span class="kicker mint">Privacy</span>
+              <div>
+                <h3>100% local</h3>
+                <p>No accounts, cloud sync, or ads.</p>
+              </div>
+            </article>
+
+            <article class="safety-mini accent-sun" data-reveal>
+              <span class="kicker sun">Limits</span>
+              <div>
+                <h3>Timers &amp; allowlists</h3>
+                <p>Daily caps with gentle 5-min reminders.</p>
+              </div>
+            </article>
+
+            <article class="safety-mini" data-reveal>
+              <span class="kicker sky">Tip</span>
+              <div>
+                <h3>Child account ready</h3>
+                <p>Pair with a Standard OS login.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="lang-row">
+          <div class="lang-list" aria-label="8 bundled offline languages">
+            <strong>8 Offline Languages</strong>
+            <span>English</span>
+            <span>Hindi</span>
+            <span>Espa&ntilde;ol</span>
+            <span>Fran&ccedil;ais</span>
+            <span>Deutsch</span>
+            <span>Portugu&ecirc;s</span>
+            <span>&#31616;&#20307;&#20013;&#25991;</span>
+            <span>&#26085;&#26412;&#35486;</span>
+          </div>
+          <div class="lang-actions">
+            <a href="/privacy" class="btn btn-outline btn-sm">Privacy Policy</a>
             <a href="/support" class="btn btn-primary btn-sm">Setup Guide &amp; FAQ</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Sunny Meadow CTA -->
-    <section class="meadow-cta" id="download">
+    <!-- Download Poster CTA (#download) -->
+    <section class="band band-paper" id="download">
       <div class="container">
-        <div class="meadow-cta-card">
-          <span class="sticker-badge warm">Windows &amp; macOS &middot; v1.2.2</span>
-          <h2>Bring Kuddle Kids to your family computer</h2>
-          <p>Lightweight, ad-free, and available now on Windows 10 &amp; 11 — with macOS (Apple Silicon &amp; Intel) coming soon.</p>
-          <div class="hero-actions" style="margin-bottom: 10px;">
-            <a href="https://apps.microsoft.com/detail/9N7B0B65PJ7Z?referrer=website" target="_blank" rel="noopener noreferrer" class="btn btn-warm btn-lg" data-store-link>
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M8 7V6a4 4 0 0 1 8 0v1" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
-                <rect x="3" y="7" width="18" height="14" rx="3.2" fill="#FFFFFF"/>
-                <rect x="7.5" y="10" width="4" height="4" rx="0.5" fill="#F25022"/>
-                <rect x="12.5" y="10" width="4" height="4" rx="0.5" fill="#7FBA00"/>
-                <rect x="7.5" y="15" width="4" height="4" rx="0.5" fill="#00A4EF"/>
-                <rect x="12.5" y="15" width="4" height="4" rx="0.5" fill="#FFB900"/>
-              </svg>
-              Download for Windows
-            </a>
-            <button type="button" class="btn btn-disabled btn-lg" disabled aria-disabled="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></svg>
-              Download for macOS
-              <span class="coming-soon-tag">Coming Soon</span>
-            </button>
-            <a href="/contact" class="btn btn-secondary btn-lg">Contact Us</a>
+        <div class="cta-poster" data-reveal>
+          <div class="cta-poster-copy">
+            <span class="kicker">Windows &amp; macOS &middot; v1.2.2</span>
+            <h2>Bring Kuddle home.</h2>
+            <p>Free in v1.2.2. Ad-free on Windows 10 &amp; 11.</p>
+            <div class="hero-actions">
+              <a href="https://apps.microsoft.com/detail/9N7B0B65PJ7Z?referrer=website" target="_blank" rel="noopener noreferrer" class="btn btn-coral btn-lg" data-store-link data-magnetic>
+                <span class="btn-inner">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="3" y="3" width="8" height="8" rx="1.2" fill="#FFFFFF"/>
+                    <rect x="13" y="3" width="8" height="8" rx="1.2" fill="#FFFFFF" fill-opacity="0.88"/>
+                    <rect x="3" y="13" width="8" height="8" rx="1.2" fill="#FFFFFF" fill-opacity="0.88"/>
+                    <rect x="13" y="13" width="8" height="8" rx="1.2" fill="#FFFFFF" fill-opacity="0.72"/>
+                  </svg>
+                  Download for Windows
+                </span>
+              </a>
+              <button type="button" class="btn btn-outline btn-lg" disabled aria-disabled="true">
+                macOS <span class="tag-soon">Soon</span>
+              </button>
+            </div>
+            <div class="cta-specs">
+              <span>Windows 10/11 (x64)</span>
+              <span>macOS 12+ (soon)</span>
+              <span>Zero ads &middot; Free in v1.2.2</span>
+            </div>
           </div>
-          <div class="cta-meta">
-            <span>Windows 10 &amp; 11 (x64)</span>
-            <span>&bull;</span>
-            <span>macOS 12+ (Apple Silicon &amp; Intel)</span>
-            <span>&bull;</span>
-            <span>Zero Ads &amp; Zero Subscriptions</span>
-            <span>&bull;</span>
-            <span>By CodeShowOff</span>
+
+          <div class="cta-poster-blocks" aria-hidden="true">
+            <div class="block-swatch block-coral"><span>Play</span>29 Games</div>
+            <div class="block-swatch block-sun"><span>Read</span>12 Stories</div>
+            <div class="block-swatch block-mint"><span>Learn</span>14 Lessons</div>
+            <div class="block-swatch block-iris"><span>Listen</span>9 Music Apps</div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Rolling Meadow Hills into Footer -->
-  <svg class="meadow-hills-svg" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0,45 Q360,5 720,40 T1440,30 L1440,80 L0,80 Z" fill="#7ED957"/>
-    <path d="M0,60 Q400,20 820,52 T1440,48 L1440,80 L0,80 Z" fill="#5CC247"/>
-  </svg>
-
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
+        <div class="footer-about">
           <a href="/" class="footer-brand">
-            <img src="/assets/logo.png" alt="Kuddle Kids logo" width="36" height="36" />
+            <img src="/assets/logo.png" alt="Kuddle Kids logo" width="34" height="34" />
             <span>Kuddle Kids</span>
           </a>
           <p>A joyful, PIN-protected Kids Mode playground for shared Windows &amp; macOS computers.</p>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Explore</h3>
           <ul>
             <li><a href="/#worlds">Kids Worlds</a></li>
-            <li><a href="/#preview">Screenshots</a></li>
+            <li><a href="/#tour">App Tour</a></li>
             <li><a href="/#how">How It Works</a></li>
             <li><a href="/#parents">Parent Controls</a></li>
           </ul>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Help</h3>
           <ul>
             <li><a href="/support">Support &amp; FAQ</a></li>
@@ -726,7 +601,7 @@
           </ul>
         </div>
 
-        <div>
+        <div class="footer-col">
           <h3>Legal</h3>
           <ul>
             <li><a href="/privacy">Privacy Policy</a></li>
@@ -736,10 +611,12 @@
         </div>
       </div>
 
+      <div class="footer-wordmark" aria-hidden="true">Kuddle Kids</div>
+
       <div class="footer-bottom">
         <span>&copy; 2026 Kuddle Kids v1.2.2</span>
-        <span>Developer: <a class="footer-dev-link" href="https://github.com/CodeShowOff" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>CodeShowOff on GitHub</a></span>
-        <span>Zero ads &middot; Zero tracking &middot; Built for families</span>
+        <span>Built by <a class="footer-dev-link" href="https://github.com/CodeShowOff" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>CodeShowOff</a></span>
+        <span>Zero ads &middot; Zero tracking &middot; Local first</span>
       </div>
     </div>
   </footer>
@@ -753,6 +630,10 @@
     </div>
   </div>
 
-  <script src="/app.js"></script>
+  <!-- Motion libraries (fail-open: site works cleanly even if blocked) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script defer src="/app.js"></script>
 </body>
 </html>
